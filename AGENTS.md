@@ -4,6 +4,7 @@
 
 ## 全库铁律
 
+- **初稿讨论与润色铁律**：讨论与修改初稿时，严格以第一版（原文基底）为准，未提及的内容一律原样保留；只修改用户明确指出的局部位置，并仅输出对应的局部替换片段，严禁反复修改已定内容，严禁大面积擅自重写覆盖。
 - **讨论不等于设定，解释不等于约束，否定旧方案不等于新增永久禁令。**
 - 改任何文件都直接改成最新内容，不留痕迹：不写来源、修订记录、日期标注、「作者定／作者对话」、「改为／删除／原来」之类的改动说明。改动历史由 git 记录。
 - 普通内容编辑和普通笔记新建可直接操作文件，不强制使用 Obsidian CLI。已有笔记的改名、移动须通过 Obsidian 应用内操作（界面、插件或 CLI），并开启自动更新内部链接；不得用文件系统改名、移动绕过链接更新。场景结构操作按 StoryLine 及相关插件的实际需求处理，场景改标题在 StoryLine 插件里改。删除须走回收站，禁止永久删除。
@@ -29,7 +30,7 @@
 | `今生/Codex/`                 | 本一层设定：Characters / Locations / Items / Culture / Lore / Organizations；Systems 空置  |
 | `今生/Scenes/Act 0–5、Act 99/` | 场景卡（成果驱动）                                                                         |
 | `今生/SceneNotes/`            | 场景笔记：节拍、边界、正文待改                                                                   |
-| `今生/Notes/`                 | 作者私人参考工作区                                                                         |
+| `今生/Notes/`                 | 作者工作区与写作规范（文风、AI 语录、大纲、课表、排期等）                                                     |
 | `今生/Research/`              | 研究资料                                                                              |
 | `今生/Archive/`               | 归档场景卡                                                                             |
 | `今生/System/`                | StoryLine 插件数据（board / plotgrid / plotlines / timeline / characters / stats 等）    |
@@ -38,6 +39,7 @@
 
 ## 规范入口索引
 
-- [[StoryLine/逆世书/AGENTS]]
-- [[StoryLine/逆世书/Codex/AGENTS]]
-- [[StoryLine/逆世书/今生/Notes/AGENTS]]
+- [[StoryLine/逆世书/AGENTS]]（写作主规范、写正文 SOP、场景卡与 SceneNotes）
+- [[StoryLine/逆世书/场景管理SOP]]（新建场景、改序、链接、`tags` 故事线与插件同步）
+- [[StoryLine/逆世书/Codex/AGENTS]]（设定层目录、命名、单一事实源、人物卡分工）
+- [[StoryLine/逆世书/今生/Notes/AGENTS]]（Notes 定位与单向依赖）

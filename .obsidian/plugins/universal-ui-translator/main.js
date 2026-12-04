@@ -129,6 +129,11 @@ var zhCN = {
   "settings.general.display-mode.replace": "\u7EAF\u8BD1\u6587",
   "settings.general.display-mode.bilingual": "\u53CC\u8BED\u5BF9\u7167",
   "settings.general.display-mode.original": "\u539F\u6587\uFF08\u6682\u505C\u56DE\u5199\uFF09",
+  // 1.6（M1）：翻译模式预设（效率优先默认——Notice 类批量通知翻译价值低且必耗 token）
+  "settings.general.mode": "\u7FFB\u8BD1\u6A21\u5F0F",
+  "settings.general.mode.desc": '\u6548\u7387\u4F18\u5148\uFF08\u9ED8\u8BA4\uFF09\uFF1A\u8DF3\u8FC7\u5176\u4ED6\u63D2\u4EF6\u7684 Notice \u5F39\u7A97\u63D0\u793A\uFF08\u6279\u91CF\u4EFB\u52A1\u7684\u901A\u77E5\u6700\u8017 token\uFF0C\u4E14\u5F39\u7A97\u51E0\u79D2\u5373\u901D\u3001\u8BD1\u6587\u5E38\u6765\u4E0D\u53CA\u663E\u793A\uFF09\uFF1B\u6548\u679C\u4F18\u5148\uFF1A\u5C3D\u91CF\u7FFB\u8BD1\u4E00\u5207\u53EF\u89C1\u6587\u672C\uFF0C\u6570\u5B57\u6A21\u677F\uFF08\u5982 "New preset: 540/1234"\uFF09\u5F52\u4E00\u5316\u540E\u540C\u7C7B\u63D0\u793A\u4EC5\u9996\u6B21\u4EA7\u751F\u8BF7\u6C42',
+  "settings.general.mode.quality": "\u6548\u679C\u4F18\u5148",
+  "settings.general.mode.efficiency": "\u6548\u7387\u4F18\u5148\uFF08\u9ED8\u8BA4\uFF09",
   "settings.general.bilingual-format": "\u53CC\u8BED\u683C\u5F0F",
   "settings.general.bilingual-format.desc": "\u4EC5\u53CC\u8BED\u5BF9\u7167\u6A21\u5F0F\u751F\u6548\uFF1B\u5BF9 API \u6D88\u8017\u65E0\u5F71\u54CD\uFF08\u4EC5\u6539\u53D8\u56DE\u5199\u6392\u7248\uFF09",
   "settings.general.bilingual-format.t-first": "\u8BD1\u6587 (\u539F\u6587)",
@@ -198,6 +203,9 @@ var zhCN = {
   "settings.cache.enable.desc": "\u662F\u4EC0\u4E48\uFF1A\u8BD1\u6587\u6301\u4E45\u5316\u5230\u63D2\u4EF6\u76EE\u5F55 translation-cache.json\u2014\u2014\u540C\u4E00\u6587\u672C\u53EA\u4ED8\u4E00\u6B21 API \u8D39\u7528\uFF0C\u91CD\u542F Obsidian \u540E\u4ECD\u7136\u6709\u6548\u3002\u4EC0\u4E48\u65F6\u5019\u5173\uFF1A\u53EA\u6709\u6392\u67E5\u7FFB\u8BD1\u5F02\u5E38\u65F6\u624D\u9700\u8981\u5173\u3002\u26A0\uFE0F \u5173\u95ED\u540E\u6BCF\u6B21\u6E32\u67D3\u754C\u9762\u90FD\u91CD\u65B0\u8C03 API\uFF0C\u540C\u4E00\u754C\u9762\u4F1A\u53CD\u590D\u6D88\u8017\u989D\u5EA6",
   "settings.cache.max-entries": "\u7F13\u5B58\u6761\u76EE\u4E0A\u9650",
   "settings.cache.max-entries.desc": "\u662F\u4EC0\u4E48\uFF1A\u5185\u5B58\u4E0E\u78C1\u76D8\u5171\u7528\u6B64\u4E0A\u9650\uFF08\u9ED8\u8BA4 50000\uFF0C\u8303\u56F4 1000\u2013200000\uFF1B\u78C1\u76D8\u53E6\u6709 64MB \u5B57\u8282\u786C\u9876\uFF0C\u5148\u5230\u5148\u622A\uFF09\uFF0C\u8D85\u51FA\u540E\u6DD8\u6C70\u6700\u4E45\u672A\u7528\u7684\u6761\u76EE\u3002\u4EC0\u4E48\u65F6\u5019\u8C03\uFF1A\u793E\u533A\u5E02\u573A README \u5168\u6587\u7FFB\u8BD1\u6761\u76EE\u91CF\u5927\uFF0C\u4E0A\u9650\u592A\u4F4E\u4F1A\u63D0\u524D\u6DD8\u6C70\u8BD1\u6587\u3001\u4E0B\u6B21\u6253\u5F00\u91CD\u590D\u6D88\u8017 API\u2014\u2014\u8BD1\u6587\u662F\u7EAF\u6587\u672C\u4E0D\u5360\u7A7A\u95F4\uFF0C\u5EFA\u8BAE\u5F80\u5BBD\u4E86\u8BBE\u3002\u4EE3\u4EF7\uFF1A\u5BB9\u91CF\u8D8A\u5927\uFF0C\u542F\u52A8\u65F6\u52A0\u8F7D\u7F13\u5B58\u8D8A\u4E45\uFF08\u6BEB\u79D2\u7EA7\uFF09\u3001\u5360\u5185\u5B58\u8D8A\u591A\u3002\u4FEE\u6539\u5373\u65F6\u751F\u6548\uFF1B\u8C03\u5C0F\u4F1A\u7ACB\u5373\u6DD8\u6C70\u6700\u65E7\u6761\u76EE",
+  "settings.cache.loose-key": "\u8DE8\u6A21\u578B/\u5F15\u64CE\u590D\u7528\u7F13\u5B58\uFF08\u5BBD\u677E\u7F13\u5B58\u952E\uFF09",
+  "settings.cache.loose-key.desc": "\u662F\u4EC0\u4E48\uFF1A\u5F00\u542F\u540E\u7F13\u5B58\u952E\u9000\u5316\u4E3A\u300C\u539F\u6587+\u76EE\u6807\u8BED\u8A00\u300D\uFF0C\u6362\u6A21\u578B\u6216\u6362\u5F15\u64CE\u540E\u65E7\u8BD1\u6587\u76F4\u63A5\u590D\u7528\uFF0C\u4E0D\u518D\u5168\u91CF\u91CD\u8BD1\u3002\u4EC0\u4E48\u65F6\u5019\u5F00\uFF1A\u7ECF\u5E38\u6362\u6A21\u578B\u8BD5\u63A2\uFF08\u540C\u4E00\u754C\u9762\u6BCF\u6362\u4E00\u6B21\u6A21\u578B\u5C31\u91CD\u8BD1\u4E00\u904D\uFF0C\u662F\u6700\u8D39\u7684\u7528\u91CF\u653E\u5927\u5668\uFF09\u3002\u4EE3\u4EF7\uFF1A\u4E0D\u540C\u6A21\u578B\u7684\u8BD1\u6587\u98CE\u683C\u4F1A\u6DF7\u6742\u5728\u540C\u4E00\u7F13\u5B58\u91CC\uFF1B\u5F00\u542F\u671F\u95F4\u300C\u6E05\u7406\u5931\u6548\u6761\u76EE\u300D\u4E0D\u53EF\u7528\u3002\u5173\u95ED\u540E\u6062\u590D\u6309 \u5F15\u64CE+\u8BED\u8A00+\u6A21\u578B \u9694\u79BB",
+  "status.cache-purge-loose": "\u5BBD\u677E\u7F13\u5B58\u952E\uFF08\u8DE8\u6A21\u578B/\u5F15\u64CE\u590D\u7528\uFF09\u5DF2\u5F00\u542F\uFF1A\u6761\u76EE\u65E0\u5F15\u64CE/\u6A21\u578B\u7EF4\u5EA6\u53EF\u5224\u5B9A\uFF0C\u6E05\u7406\u4F1A\u8BEF\u5220\u5171\u4EAB\u8BD1\u6587\u2014\u2014\u5DF2\u7981\u7528\u3002\u5982\u9700\u6E05\u7406\u8BF7\u5148\u5173\u95ED\u8BE5\u5F00\u5173",
   "settings.cache.disk-absent": "\u78C1\u76D8\u6587\u4EF6\u5C1A\u672A\u521B\u5EFA",
   "settings.cache.disk-size": "\u78C1\u76D8\u6587\u4EF6\u7EA6 {mb} MB",
   "settings.cache.last-flush": "\u6700\u540E\u843D\u76D8 {time}",
@@ -264,6 +272,9 @@ var zhCN = {
   "settings.advanced.timeout.desc": "\u9ED8\u8BA4 30000\uFF08R-23\uFF1A\u6162\u5F15\u64CE\u4E0A\u8C03\uFF09\uFF1B\u53EF\u914D\u7F6E 5000\u2013120000\uFF084.2.2\uFF09\u3002\u8D85\u65F6\u7684\u8BF7\u6C42\u6309\u5931\u8D25\u5904\u7406\uFF1A\u5DF2\u53D1\u9001\u7684\u5B57\u7B26\u901A\u5E38\u4ECD\u4F1A\u8BA1\u8D39",
   "settings.advanced.debug": "\u8C03\u8BD5\u6A21\u5F0F",
   "settings.advanced.debug.desc": "Console \u8F93\u51FA\u62E6\u622A\u65E5\u5FD7\u3002\u7EAF\u672C\u5730\u884C\u4E3A\uFF0C\u96F6 API \u6D88\u8017",
+  // 1.6（F）：成本审计日志
+  "settings.advanced.cost-audit-log": "\u6210\u672C\u5BA1\u8BA1\u65E5\u5FD7",
+  "settings.advanced.cost-audit-log.desc": "\u5F00\u542F\u540E\u6BCF\u6761\u9001\u8BD1\u8BF7\u6C42\u5728 Console \u6253\u5370\u660E\u7EC6\uFF08\u6587\u672C\u622A\u65AD 60 \u5B57\u7B26 + \u6765\u6E90\u901A\u9053 + \u5B57\u7B26\u6570\uFF09\uFF0C\u53EF\u81EA\u67E5\u300C\u8C01\u5728\u70E7 token\u300D\u3001\u53CD\u9988\u95EE\u9898\u65F6\u9644\u65E5\u5FD7\u5B9A\u4F4D\u3002\u7EAF\u672C\u5730\u884C\u4E3A\uFF0C\u96F6\u989D\u5916 API \u6D88\u8017",
   // —— Provider 错误消息（批次五 33 条：值逐字取自源码字面量；消息构造时刻 t() 解析）——
   "provider.http-not-injected": "HttpClient \u672A\u6CE8\u5165",
   "provider.request": "\u8BF7\u6C42",
@@ -395,6 +406,12 @@ var en = {
   "settings.general.display-mode.replace": "Translation only",
   "settings.general.display-mode.bilingual": "Bilingual",
   "settings.general.display-mode.original": "Original (paused)",
+  // 1.6 (M1): translation mode preset (efficiency-first default — batch notices cost the
+  // most tokens yet rarely live long enough to display a translation)
+  "settings.general.mode": "Translation mode",
+  "settings.general.mode.desc": 'Efficiency-first (default): skips Notice popups from other plugins (batch-task notices burn the most tokens and vanish in seconds, before any translation can land); Quality-first: translates everything visible. Number templates (e.g. "New preset: 540/1234") are normalized so each template is paid for only once',
+  "settings.general.mode.quality": "Quality first",
+  "settings.general.mode.efficiency": "Efficiency first (default)",
   "settings.general.bilingual-format": "Bilingual format",
   "settings.general.bilingual-format.desc": "Applies in bilingual mode only; no API impact (layout of the written-back text only)",
   "settings.general.bilingual-format.t-first": "Translation (original)",
@@ -464,6 +481,9 @@ var en = {
   "settings.cache.enable.desc": "What: translations persist to translation-cache.json in the plugin folder \u2014 each text costs API once and survives Obsidian restarts. When to turn off: only while troubleshooting translation issues. \u26A0\uFE0F While off, every render re-calls the API and the same UI repeatedly spends quota",
   "settings.cache.max-entries": "Cache entry limit",
   "settings.cache.max-entries.desc": "What: shared by memory and disk (default 50000, range 1000\u2013200000; disk also has a 64MB byte cap, first-come first-trimmed); oldest entries evicted beyond it. When to adjust: market README translations add many entries; a low limit evicts early and re-spends API next time \u2014 translations are plain text and small, set generously. Trade-off: a bigger cache loads longer at startup (milliseconds) and uses more memory. Changes apply immediately; lowering evicts the oldest entries right away",
+  "settings.cache.loose-key": "Reuse cache across models/engines (loose cache key)",
+  "settings.cache.loose-key.desc": "What: the cache key degrades to text+target language, so old translations are reused after switching models or engines \u2014 no full re-translation. When to enable: if you often try different models (each switch otherwise re-translates the whole UI \u2014 the biggest usage amplifier). Trade-off: translations from different models get mixed in one cache; \u201CPurge stale entries\u201D is disabled while this is on. Turning it off restores engine+language+model isolation",
+  "status.cache-purge-loose": "Loose cache key (cross-model/engine reuse) is on: entries carry no engine/model dimension to match, purging would delete shared translations \u2014 disabled. Turn the toggle off first if you need to purge",
   "settings.cache.disk-absent": "Disk file not created yet",
   "settings.cache.disk-size": "Disk file \u2248 {mb} MB",
   "settings.cache.last-flush": "Last flush {time}",
@@ -530,6 +550,9 @@ var en = {
   "settings.advanced.timeout.desc": "Default 30000 (R-23: raise for slow engines); configurable 5000\u2013120000 (4.2.2). Timed-out requests count as failed: sent characters are usually still billed",
   "settings.advanced.debug": "Debug mode",
   "settings.advanced.debug.desc": "Console interception logs. Purely local, zero API cost",
+  // 1.6 (F): cost audit log
+  "settings.advanced.cost-audit-log": "Cost audit log",
+  "settings.advanced.cost-audit-log.desc": "When on, every translation request prints a line to the Console (text truncated to 60 chars + source channel + char count) so you can audit what burns tokens and attach logs to bug reports. Purely local, zero extra API cost",
   // —— Provider error messages (batch 5: 33 entries, resolved via t() at message-construction time) ——
   "provider.http-not-injected": "HttpClient not injected",
   "provider.request": "request",
@@ -604,6 +627,12 @@ var BatchTranslator = class _BatchTranslator {
     this.byText = /* @__PURE__ */ new Map();
     this.timer = null;
     this.flushing = false;
+    /** 1.6.0（E1-b）：已取走结算中、尚未全部完成的条数（flush 取走 entries 时置位、
+     *  F3 逐批上报点同步递减、finally 归零）。原口径 queue.length 在 flush 后立即清零，
+     *  真机实测（1116-0836 复审）：dom 逐条异步预算检查把提交摊薄跨窗口，队列峰值
+     *  常规时序下爬不过 30，降级结构性不触发——计入在途后，批次结算期（API 慢时
+     *  可达数秒）队列深度持续 >30，触发面覆盖真实堆积场景（用户拍板 b） */
+    this.inflight = 0;
     this.statSubmitted = 0;
     this.statCompleted = 0;
     this.statFailed = 0;
@@ -636,6 +665,16 @@ var BatchTranslator = class _BatchTranslator {
       failed: this.statFailed
     };
   }
+  /**
+   * 1.6（E1）→ 1.6.0 收尾（b 拍板）：当前待结算条数 = 聚合窗口内 queue.length +
+   * 已取走在途未结算 inflight。dom 高峰降级（效率档）据此判定；计入在途使批次
+   * 结算期（API 慢/堆积时）队列深度持续高于阈值，触发面覆盖真实风暴（复审发现
+   * 原纯 queue 口径在逐条摊薄时序下结构性不触发，见验收报告 v1.1 §四-1）。
+   * 注意装配层 must 经 this 调用期取 batcher（refreshRuntime 会重建实例），不得构造期捕获。
+   */
+  pendingCount() {
+    return this.queue.length + this.inflight;
+  }
   schedule() {
     var _a;
     if (this.timer)
@@ -656,6 +695,7 @@ var BatchTranslator = class _BatchTranslator {
       const groups = this.byText;
       this.queue = [];
       this.byText = /* @__PURE__ */ new Map();
+      this.inflight = entries.length;
       const provider = this.getProvider();
       if (!provider || entries.length === 0) {
         for (const e of entries)
@@ -674,6 +714,8 @@ var BatchTranslator = class _BatchTranslator {
             const batch = batches[idx++];
             await this.runBatch(provider, batch, groups);
             remaining -= batch.length;
+            if (this.flushing)
+              this.inflight = remaining;
             (_b2 = (_a2 = this.options).onQueueChange) == null ? void 0 : _b2.call(_a2, remaining);
           }
         }
@@ -681,6 +723,7 @@ var BatchTranslator = class _BatchTranslator {
       await Promise.all(workers);
     } finally {
       this.flushing = false;
+      this.inflight = 0;
       (_c = (_b = this.options).onQueueChange) == null ? void 0 : _c.call(_b, this.queue.length);
       if (this.queue.length > 0)
         this.schedule();
@@ -760,12 +803,15 @@ var import_crypto = require("crypto");
 var DEFAULT_SETTINGS = {
   enabled: true,
   targetLang: "zh-CN",
+  // 1.6（M1）：默认效率优先（用户反馈拍板：Notice 类批量通知翻译价值低且必耗 token）
+  mode: "efficiency",
   displayMode: "replace",
   bilingualFormat: "{t} ({o})",
   activeProvider: "openai",
   providers: {},
   cacheEnabled: true,
   cacheMaxEntries: 5e4,
+  looseCacheKey: false,
   batchWindowMs: 100,
   maxConcurrentRequests: 3,
   requestTimeoutMs: 3e4,
@@ -783,7 +829,8 @@ var DEFAULT_SETTINGS = {
   interceptors: { command: true, menu: true, setting: true, dom: true, marketplace: true },
   usageInStatusBar: true,
   uiLanguage: "auto",
-  debugMode: false
+  debugMode: false,
+  costAuditLog: false
 };
 var CACHE_SCHEMA_VERSION = 1;
 
@@ -811,6 +858,11 @@ var CacheManager = class {
   }
   static makeKey(src, providerId, targetLang, model) {
     return (0, import_crypto.createHash)("sha256").update(src + providerId + targetLang + model).digest("hex").slice(0, 16);
+  }
+  /** 1.5（B3）：宽松键——仅原文+目标语言维度，跨引擎/模型复用译文（设置 looseCacheKey 开启时使用）。
+   *  "loose:" 前缀与严格键空间隔离（严格键 = 原文+引擎+语言+模型 直连哈希，无前缀） */
+  static makeLooseKey(src, targetLang) {
+    return (0, import_crypto.createHash)("sha256").update("loose:" + src + targetLang).digest("hex").slice(0, 16);
   }
   /** 待落盘新条目数（配合「累计 100 条批量写入」策略） */
   get pendingWrites() {
@@ -911,7 +963,6 @@ var CacheManager = class {
   }
   /** 批量落盘：内存视图（含 load 读入的磁盘条目）按条数与字节双上限截断后写 JSON */
   async flush() {
-    var _a, _b;
     await this.load();
     if (this.now() - this.lastBakAt >= BAK_REFRESH_MS) {
       const stamp = this.now();
@@ -923,6 +974,35 @@ var CacheManager = class {
       } catch (e) {
       }
     }
+    await this.io.write(this.filePath, JSON.stringify(this.serialize()));
+    this.dirtyCount = 0;
+    this.accessDirty = false;
+    this.lastFlushAt = this.now();
+  }
+  /**
+   * 1.5（F1）：卸载同步落盘——writeSync(tmp) + renameSync 原子替换。
+   * 真机实证（文档/1022-1427 E4/E5）：onunload 的 void flush() 在强杀与优雅关闭下都来不及完成，
+   * 翻译成功但未落盘的译文即丢失；同步路径是唯一可靠兜底。rename 原子性同时根治
+   * 覆盖写一半崩溃的文件损坏窗口（写坏的只是 tmp，主文件始终是上一完整版本）。
+   * 不做 .bak 复制（耗时；rename 已保证主文件不损坏）。
+   * @returns true=同步落盘成功；false=失败（调用方回落异步 flush）
+   */
+  flushSync(sync) {
+    try {
+      const tmp = `${this.filePath}.tmp`;
+      sync.writeSync(tmp, JSON.stringify(this.serialize()));
+      sync.renameSync(tmp, this.filePath);
+      this.dirtyCount = 0;
+      this.accessDirty = false;
+      this.lastFlushAt = this.now();
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+  /** flush/flushSync 共享的序列化视图：排序（最近访问优先）→ 条数上限 → 字节硬顶 */
+  serialize() {
+    var _a, _b;
     const sorted = [...this.mem.entries()].sort(([, a], [, b]) => {
       var _a2, _b2;
       return ((_a2 = b.lastAccessAt) != null ? _a2 : b.updatedAt) - ((_b2 = a.lastAccessAt) != null ? _b2 : a.updatedAt);
@@ -935,14 +1015,7 @@ var CacheManager = class {
         break;
       kept[key] = e;
     }
-    const file = {
-      schemaVersion: CACHE_SCHEMA_VERSION,
-      entries: kept
-    };
-    await this.io.write(this.filePath, JSON.stringify(file));
-    this.dirtyCount = 0;
-    this.accessDirty = false;
-    this.lastFlushAt = this.now();
+    return { schemaVersion: CACHE_SCHEMA_VERSION, entries: kept };
   }
   stats() {
     const total = this.hits + this.misses;
@@ -1061,11 +1134,15 @@ var _FilterEngine = class _FilterEngine {
       return false;
     if (t2.length > _FilterEngine.MAX_TRANSLATABLE_CHARS)
       return false;
-    if (/^([a-zA-Z]:[\\/]|[\\/]|~[\\/]|\.{1,2}[\\/])/.test(t2))
+    if (/^([a-zA-Z]:[\\/]|[\\/]|~[\\/]|\\.{1,2}[\\/])/.test(t2))
       return false;
     if (/^[\w.-]+([\\/][\w .-]+)+$/.test(t2))
       return false;
     if (/^[\w-]+\.[a-zA-Z0-9]{1,5}$/.test(t2))
+      return false;
+    if (/^[a-z][a-z0-9]*(-[a-z0-9]+)+$/.test(t2))
+      return false;
+    if (/^[a-z][a-z0-9]*(_[a-z0-9]+)+$/.test(t2))
       return false;
     if (/^(https?|ftp|obsidian|mailto|tel):/i.test(t2))
       return false;
@@ -1090,6 +1167,15 @@ var _FilterEngine = class _FilterEngine {
     const matches = text.match(/\{\d+\}|%[sd]|\{\{[^}]+\}\}/g);
     return matches != null ? matches : [];
   }
+  /**
+   * 1.5（G2）：专名形态判定——1~4 个首字母大写词（如 "Dataview"、"Obsidian Git"、
+   * "Michael Brenan"）。仅市场条目卡片的收集阶段使用（卡片内容 = 插件显示名+作者名+
+   * 下载量+简介，前三者按此形态跳过送译保留原文；详情 README 的章节标题同形态但
+   * 那里不启用——避免漏译 "Installation" 等标题）。
+   */
+  static isProperNounLike(text) {
+    return /^[A-Z][\w&'.-]*(\s+[A-Z][\w&'.-]*){0,3}$/.test(text.trim());
+  }
   /** 规则 6：占位符 token 化保护，送译 masked 而非原文 */
   static protectPlaceholders(text) {
     const tokens = _FilterEngine.extractPlaceholders(text);
@@ -1107,6 +1193,62 @@ var _FilterEngine = class _FilterEngine {
     });
     return out;
   }
+  static maskAll(text) {
+    const tokens = [];
+    const spans = [];
+    const numericValues = [];
+    const re = new RegExp(_FilterEngine.MASK_PATTERN_SOURCE, "g");
+    const masked = text.replace(re, (m) => {
+      const token = `__UUTPH${tokens.length}__`;
+      tokens.push(token);
+      spans.push(m);
+      if (/^\d/.test(m))
+        numericValues.push(m);
+      return token;
+    });
+    return { masked, spans, numericValues };
+  }
+  /**
+   * 1.6（C3）：按 spans 还原（token → 原文 span，含数字值）。
+   * 与既有 restorePlaceholders（token → token，供显式占位符直接回填）不同——
+   * maskAll 的 token 必须回填原文值，数字模板跨缓存命中才能各自还原正确数字。
+   */
+  static restoreSpans(translated, spans) {
+    let out = translated;
+    spans.forEach((span, i) => {
+      out = out.split(`__UUTPH${i}__`).join(span);
+    });
+    return out;
+  }
+  /**
+   * 1.6（C2）：还原校验——masked 态译文的 token 编号集合必须与送译 masked 完全一致
+   * （不多不少：少 = 模型吞 token，多 = 模型幻觉 token），且还原后每个数字 token 的值
+   * 须以字符串形式出现（对正确还原是恒真安全网：guard 住"token 未被回填值"类回归；
+   * 已知边界：千分位形态译文去逗号会被误杀——罕见，接受，走回退原文）。
+   * 通过返回还原后的译文；违例返回 null（调用方走 failed：回退原文、不写缓存）。
+   */
+  static validateAndRestore(rawMasked, spans, numericValues) {
+    const expected = new Set(spans.map((_, i) => `__UUTPH${i}__`));
+    const found = /* @__PURE__ */ new Set();
+    const re = /__UUTPH\d+__/g;
+    let m;
+    while ((m = re.exec(rawMasked)) !== null)
+      found.add(m[0]);
+    for (const tk of expected) {
+      if (!found.has(tk))
+        return null;
+    }
+    for (const tk of found) {
+      if (!expected.has(tk))
+        return null;
+    }
+    const restored = _FilterEngine.restoreSpans(rawMasked, spans);
+    for (const v of numericValues) {
+      if (!restored.includes(v))
+        return null;
+    }
+    return restored;
+  }
   /**
    * 规则 6 校验闭环：还原后译文与原文的占位符集合必须一致。
    * 不一致时调用方丢弃译文、回退原文，且不写入缓存（残缺译文落盘会永久化）。
@@ -1119,6 +1261,17 @@ var _FilterEngine = class _FilterEngine {
 };
 /** 单条可送译文本长度上限（字符）；超出拒绝送译（成本与缓存硬上限，v1.1.5） */
 _FilterEngine.MAX_TRANSLATABLE_CHARS = 2e3;
+/**
+ * 1.6（C1）：单趟联合提取——显式占位符（{0}/%s/{{var}}）与裸数字（整数/小数/千分位/
+ * 百分比）合并正则一次扫描、统一编号后逐 span 替换为 __UUTPHn__。
+ * 禁止两层串行调用 protectPlaceholders：两函数各自从 0 编号且数字正则会互噬 token
+ * 下标数字（审查实测 "%s" 丢失、"{{user2}}" 破坏）；replace 单趟天然规避互噬。
+ * 数字负向前瞻 (?![\da-zA-Z]) 排除粘连形态：字母紧跟（1st/10K）与回溯截断的数字
+ * 前缀（"10K" 中 \d+ 贪婪 "10" 被拒后回溯 "1"——前瞻同时排除数字，短前缀即被拒绝，
+ * 整个数字串保持原样；C 批次门禁实测抓出）。B2B 前后皆字母天然不 mask。
+ * 动态数字模板（"New preset: 540/1234" 型）masked 后同模板共享缓存键——归一化缓存的根基。
+ */
+_FilterEngine.MASK_PATTERN_SOURCE = "\\{\\d+\\}|%[sd]|\\{\\{[^}]+\\}\\}|\\d+(?:[.,]\\d+)*%?(?![\\da-zA-Z])";
 var FilterEngine = _FilterEngine;
 
 // src/core/coordinator.ts
@@ -1148,9 +1301,11 @@ var TranslationCoordinator = class {
    * 不再把失败静默显示成成功（用户实测"点击无反应"的根因）
    * @param opts.bypassNegativeCache 手动点击 = 显式重试意图，跳过 5 分钟负缓存；
    *   熔断与预算不受影响（钱包保护不动）
+   * @param opts.cacheOnly 1.5（F3）：只查 过滤→术语表→缓存，未命中直接原文返回（outcome
+   *   "cache-miss"），不发任何 API——弹窗重开时自动回写已译内容用，零 token 成本
    */
   async translateWithOutcome(text, ctx, opts) {
-    var _a, _b, _c, _d, _e, _f, _g, _h, _i, _j, _k, _l;
+    var _a, _b, _c, _d, _e, _f, _g, _h, _i, _j, _k, _l, _m, _n, _o, _p, _q, _r;
     if (!this.filter.shouldTranslate(text))
       return { text, outcome: "filtered" };
     const fixed = this.options.glossary[text];
@@ -1159,40 +1314,57 @@ var TranslationCoordinator = class {
     const provider = this.getProvider();
     if (!provider)
       return { text, outcome: "no-provider" };
+    const { masked, spans, numericValues } = FilterEngine.maskAll(text);
     const cacheOn = (_c = (_b = (_a = this.options).isCacheEnabled) == null ? void 0 : _b.call(_a)) != null ? _c : true;
     const model = (_f = (_e = (_d = this.options).getModelId) == null ? void 0 : _e.call(_d)) != null ? _f : "";
-    const key = CacheManager.makeKey(text, provider.id, this.options.targetLang, model);
+    const key = ((_h = (_g = this.options).isLooseCacheKey) == null ? void 0 : _h.call(_g)) ? CacheManager.makeLooseKey(masked, this.options.targetLang) : CacheManager.makeKey(masked, provider.id, this.options.targetLang, model);
     const hit = cacheOn ? this.cache.get(key) : null;
-    if (hit)
-      return { text: hit.tgt, outcome: "cache" };
-    if (this.options.usageTracker && await this.options.usageTracker.isOverBudget((_g = this.options.monthlyCharBudget) != null ? _g : null)) {
+    if (hit) {
+      const cached = FilterEngine.validateAndRestore(hit.tgt, spans, numericValues);
+      if (cached !== null)
+        return { text: cached, outcome: "cache" };
+    }
+    if (opts == null ? void 0 : opts.cacheOnly)
+      return { text, outcome: "cache-miss" };
+    if (ctx.source === "dom" && ctx.pluginId === "unknown" && ((_j = (_i = this.options).shouldThrottleDom) == null ? void 0 : _j.call(_i))) {
+      return { text, outcome: "throttled" };
+    }
+    if (this.options.usageTracker && await this.options.usageTracker.isOverBudget((_k = this.options.monthlyCharBudget) != null ? _k : null)) {
       if (!this.budgetNotified) {
         this.budgetNotified = true;
-        (_i = (_h = this.options).onBudgetExceeded) == null ? void 0 : _i.call(_h);
+        (_m = (_l = this.options).onBudgetExceeded) == null ? void 0 : _m.call(_l);
       }
       return { text, outcome: "budget" };
     }
     if (this.isCircuitOpen())
       return { text, outcome: "circuit" };
     if (!(opts == null ? void 0 : opts.bypassNegativeCache)) {
-      const neg = this.negativeCache.get(text);
+      const neg = this.negativeCache.get(masked);
       if (neg !== void 0 && this.now() - neg < NEGATIVE_TTL_MS) {
         return { text, outcome: "negative-cache" };
       }
     }
     try {
-      const { masked, tokens } = FilterEngine.protectPlaceholders(text);
       const context = `${ctx.source}:${ctx.pluginId}`;
+      if ((_o = (_n = this.options).isCostAuditLog) == null ? void 0 : _o.call(_n)) {
+        console.log("[UUT]", ctx.source, ctx.pluginId, masked.length, masked.slice(0, 60));
+      }
       const raw = this.options.translateVia ? await this.options.translateVia(masked, context) : await provider.translate(masked, { context });
-      const restored = FilterEngine.restorePlaceholders(raw.trim(), tokens);
-      void ((_j = this.options.usageTracker) == null ? void 0 : _j.record(masked.length, restored.length));
+      const restored = FilterEngine.validateAndRestore(raw.trim(), spans, numericValues);
+      if (restored === null) {
+        this.noteFailure(masked);
+        return { text, outcome: "failed", error: t("common.placeholder-rewritten") };
+      }
+      void ((_p = this.options.usageTracker) == null ? void 0 : _p.record(masked.length, restored.length));
       if (!FilterEngine.placeholdersIntact(text, restored)) {
+        this.noteFailure(masked);
         return { text, outcome: "failed", error: t("common.placeholder-rewritten") };
       }
       if (cacheOn) {
         this.cache.set(key, {
           src: text,
-          tgt: restored,
+          // 1.6（C3）：tgt 存 masked 态译文（未还原）——同模板不同数字命中后按当前 spans 还原
+          tgt: raw.trim(),
           provider: provider.id,
           lang: this.options.targetLang,
           // v1.1.9：缓存键已含模型维度，条目冗余一份供「清理失效条目」按模型判定
@@ -1206,12 +1378,12 @@ var TranslationCoordinator = class {
     } catch (e) {
       if (/HTTP 40[13]/.test(String(e)) && !this.authNotified) {
         this.authNotified = true;
-        (_l = (_k = this.options).onAuthFailure) == null ? void 0 : _l.call(_k);
+        (_r = (_q = this.options).onAuthFailure) == null ? void 0 : _r.call(_q);
       }
       if (this.consecutiveFailures < 3) {
         console.warn(t("common.log-translate-failed", { n: String(e).slice(0, 160) }));
       }
-      this.noteFailure(text, e);
+      this.noteFailure(masked, e);
       return { text, outcome: "failed", error: String(e).slice(0, 160) };
     }
   }
@@ -1538,13 +1710,14 @@ var SKIP_SELECTORS = [
 ];
 var DOMPatcher = class {
   constructor(coordinator, format, isBilingual, debug = () => {
-  }, app, rescanIntervalMs = 3e3) {
+  }, app, rescanIntervalMs = 3e3, skipNotice = () => false) {
     this.coordinator = coordinator;
     this.format = format;
     this.isBilingual = isBilingual;
     this.debug = debug;
     this.app = app;
     this.rescanIntervalMs = rescanIntervalMs;
+    this.skipNotice = skipNotice;
     this.observers = [];
     this.documents = /* @__PURE__ */ new Set();
     this.layoutEventRef = null;
@@ -1692,6 +1865,8 @@ var DOMPatcher = class {
       if (el.closest(sel))
         return true;
     }
+    if (this.skipNotice() && el.closest(".notice"))
+      return true;
     return false;
   }
   scheduleIdle() {
@@ -1715,7 +1890,7 @@ var DOMPatcher = class {
     );
   }
   async processNode(node) {
-    var _a, _b, _c;
+    var _a, _b, _c, _d;
     const original = (_a = node.nodeValue) != null ? _a : "";
     const trimmed = original.trim();
     if (trimmed.length < 2)
@@ -1737,10 +1912,25 @@ var DOMPatcher = class {
       }
       return;
     }
-    const translated = await this.coordinator.translate(trimmed, {
+    const res = await this.coordinator.translateWithOutcome(trimmed, {
       source: "dom",
       pluginId: "unknown"
     });
+    if (res.outcome === "throttled") {
+      this.processed.delete(node);
+      const attempts = ((_c = this.retryAttempts.get(node)) != null ? _c : 0) + 1;
+      this.retryAttempts.set(node, attempts);
+      if (attempts <= 15) {
+        window.setTimeout(() => {
+          if (node.isConnected && this.documents.size > 0) {
+            this.enqueue(node, true);
+            this.scheduleIdle();
+          }
+        }, 2e3);
+      }
+      return;
+    }
+    const translated = res.text;
     if (!node.isConnected)
       return;
     let formatted = this.format(translated, trimmed);
@@ -1758,7 +1948,7 @@ var DOMPatcher = class {
     } finally {
       this.writing = false;
     }
-    this.processed.set(node, ((_c = node.nodeValue) != null ? _c : "").trim());
+    this.processed.set(node, ((_d = node.nodeValue) != null ? _d : "").trim());
   }
   /**
    * v1.1.5：外部通道（MarketplacePatcher 条目「译」）回写后登记——
@@ -1896,7 +2086,7 @@ var MarketplacePatcher = class {
       btn.addEventListener("click", (e) => {
         e.preventDefault();
         e.stopPropagation();
-        void this.translateItem(item, btn);
+        void this.translateItem(item, btn, void 0, { protectProperNouns: true });
       });
       item.appendChild(btn);
       added++;
@@ -1939,10 +2129,13 @@ var MarketplacePatcher = class {
     btn.addEventListener("click", (e) => {
       e.preventDefault();
       e.stopPropagation();
-      const modal = detail.closest(".mod-community-plugin");
-      void this.translateItem(modal != null ? modal : detail, btn, ".modal-sidebar");
+      const modal2 = detail.closest(".mod-community-plugin");
+      void this.translateItem(modal2 != null ? modal2 : detail, btn, ".modal-sidebar");
     });
     detail.insertBefore(btn, detail.firstChild);
+    const modal = detail.closest(".mod-community-plugin");
+    if (modal)
+      void this.cacheOnlyPass(modal, ".modal-sidebar");
     return true;
   }
   /**
@@ -1952,7 +2145,7 @@ var MarketplacePatcher = class {
    * v1.1.8：done===0 且本轮有节点因重渲染游离 → 自动重试一次（译文已缓存，零成本秒出）
    * @param skipClosest v1.1.6：额外排除的子树选择器（详情弹窗传 ".modal-sidebar" 跳过左侧列表）
    */
-  async translateItem(item, btn, skipClosest) {
+  async translateItem(item, btn, skipClosest, opts) {
     var _a;
     btn.textContent = "\u2026";
     btn.setAttribute("disabled", "true");
@@ -1961,9 +2154,9 @@ var MarketplacePatcher = class {
       const stats = await this.translatePass(item, skipClosest, (settled, total) => {
         if (btn.isConnected && total > 0)
           btn.textContent = `${settled}/${total}`;
-      });
+      }, opts);
       if (stats.detached > 0 && item.isConnected) {
-        const retry = await this.translatePass(item, skipClosest);
+        const retry = await this.translatePass(item, skipClosest, void 0, opts);
         stats.done += retry.done;
         stats.modeSuppressed += retry.modeSuppressed;
         stats.outcomes.push(...retry.outcomes);
@@ -2004,7 +2197,7 @@ var MarketplacePatcher = class {
    * v1.2 P1：可选 onSettle 进度回调——分母为送译节点总数（先收集后送译，开译即知），
    * 分子在每个节点任意结局（成功/失败/游离/模式抑制）结算时递增，确定型不回退
    */
-  async translatePass(item, skipClosest, onSettle) {
+  async translatePass(item, skipClosest, onSettle, opts) {
     const doc = item.ownerDocument;
     const skipSelector = "[data-no-translate], [data-uut], code, pre" + (skipClosest ? `, ${skipClosest}` : "");
     const walker = doc.createTreeWalker(item, NodeFilter.SHOW_TEXT, {
@@ -2022,10 +2215,12 @@ var MarketplacePatcher = class {
       nodes.push(cur);
       cur = walker.nextNode();
     }
-    const targets = nodes.filter((n) => {
-      var _a;
-      return ((_a = n.nodeValue) != null ? _a : "").trim().length >= 2;
-    });
+    const targets = nodes.filter(
+      (n) => {
+        var _a, _b;
+        return ((_a = n.nodeValue) != null ? _a : "").trim().length >= 2 && !((opts == null ? void 0 : opts.protectProperNouns) && FilterEngine.isProperNounLike(((_b = n.nodeValue) != null ? _b : "").trim()));
+      }
+    );
     const total = targets.length;
     let settled = 0;
     const progress = total > 0 ? this.beginProgress(doc, total) : null;
@@ -2059,6 +2254,9 @@ var MarketplacePatcher = class {
           outcomes.push(res.outcome);
           if (res.outcome === "failed") {
             firstError != null ? firstError : firstError = res.error;
+            return;
+          }
+          if (res.outcome === "throttled") {
             return;
           }
           const formatted = this.format(res.text, trimmed);
@@ -2096,6 +2294,56 @@ var MarketplacePatcher = class {
     }
     this.endProgress(doc, progress, done);
     return { done, detached, modeSuppressed, outcomes, firstError };
+  }
+  /**
+   * 1.5（F3）：cache-only 自动回写——只查缓存与术语表，未命中不发任何 API（零 token 成本）。
+   * 详情重渲染/弹窗重开时由 injectDetailButton 触发：上次翻译中途关窗的已译内容自动呈现。
+   * 回写的文本节点内容变为目标语言后，后续手动「译」趟经 FilterEngine 规则 5c 天然跳过
+   * （不打 data-uut 标记，避免与手动趟的延迟打标状态交叉）。
+   */
+  async cacheOnlyPass(item, skipClosest) {
+    const doc = item.ownerDocument;
+    if (!doc)
+      return;
+    const skipSelector = "[data-no-translate], [data-uut], code, pre" + (skipClosest ? `, ${skipClosest}` : "");
+    const walker = doc.createTreeWalker(item, NodeFilter.SHOW_TEXT, {
+      acceptNode: (n) => {
+        var _a;
+        return ((_a = n.parentElement) == null ? void 0 : _a.closest(skipSelector)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    const nodes = [];
+    let cur = walker.nextNode();
+    while (cur) {
+      nodes.push(cur);
+      cur = walker.nextNode();
+    }
+    await Promise.all(
+      nodes.map(async (node) => {
+        var _a, _b;
+        const original = (_a = node.nodeValue) != null ? _a : "";
+        const trimmed = original.trim();
+        if (trimmed.length < 2)
+          return;
+        try {
+          const res = await this.coordinator.translateWithOutcome(
+            trimmed,
+            { source: "dom", pluginId: "marketplace" },
+            { cacheOnly: true }
+          );
+          if (res.outcome !== "cache" && res.outcome !== "glossary")
+            return;
+          const formatted = this.format(res.text, trimmed);
+          if (formatted === null || formatted === trimmed)
+            return;
+          if (!node.isConnected)
+            return;
+          node.nodeValue = original.replace(trimmed, formatted);
+          (_b = this.onWriteBack) == null ? void 0 : _b.call(this, node);
+        } catch (e) {
+        }
+      })
+    );
   }
   /** P1 二级：注册一趟在途翻译（取消该文档待移除计时器，复用已有浮条） */
   beginProgress(doc, total) {
@@ -2566,7 +2814,8 @@ function buildUiTranslationPrompt(targetLang) {
     `You are a UI localization expert. Translate the following interface text into ${targetLang}.`,
     "Rules:",
     `1. ${resolveRule1(targetLang)}`,
-    "2. Preserve placeholders exactly: {0}, %s, {{variable}}",
+    // 1.6（C4）：数字归一化后送译文本含 __UUTPHn__ 联合 token，与显式占位符一并明示保护
+    "2. Preserve placeholders exactly: {0}, %s, {{variable}}, __UUTPH0__",
     "3. Preserve keyboard shortcuts exactly: Ctrl+P, Cmd+Shift+S",
     "4. Preserve brand names, plugin names and proper nouns",
     "5. Return ONLY the translation, no explanations",
@@ -3153,6 +3402,12 @@ var UutSettingTab = class extends import_obsidian6.PluginSettingTab {
         await this.plugin.saveSettings();
       })
     );
+    new import_obsidian6.Setting(el).setName(t("settings.general.mode")).setDesc(t("settings.general.mode.desc")).addDropdown(
+      (d) => d.addOption("quality", t("settings.general.mode.quality")).addOption("efficiency", t("settings.general.mode.efficiency")).setValue(s.mode).onChange(async (v) => {
+        s.mode = v;
+        await this.plugin.saveSettings();
+      })
+    );
     new import_obsidian6.Setting(el).setName(t("settings.general.bilingual-format")).setDesc(t("settings.general.bilingual-format.desc")).addDropdown(
       (d) => d.addOption("{t} ({o})", t("settings.general.bilingual-format.t-first")).addOption("{o} | {t}", t("settings.general.bilingual-format.o-first")).setValue(s.bilingualFormat).onChange(async (v) => {
         s.bilingualFormat = v;
@@ -3457,6 +3712,13 @@ var UutSettingTab = class extends import_obsidian6.PluginSettingTab {
         }
       });
     });
+    new import_obsidian6.Setting(el).setName(t("settings.cache.loose-key")).setDesc(t("settings.cache.loose-key.desc")).addToggle(
+      (tg) => tg.setValue(s.looseCacheKey).onChange(async (v) => {
+        s.looseCacheKey = v;
+        await this.plugin.saveSettings();
+        await this.renderTabs();
+      })
+    );
     const stats = this.plugin.cache.stats();
     const bytes = await this.plugin.cacheFileBytes();
     const sizeInfo = bytes === null ? t("settings.cache.disk-absent") : t("settings.cache.disk-size", { mb: (bytes / 1024 / 1024).toFixed(2) });
@@ -3476,13 +3738,13 @@ var UutSettingTab = class extends import_obsidian6.PluginSettingTab {
         await this.renderTabs();
       })
     );
-    new import_obsidian6.Setting(el).setName(t("settings.cache.purge-stale")).setDesc(t("settings.cache.purge-stale.desc")).addButton(
-      (b) => b.setButtonText(t("settings.cache.purge-stale")).onClick(async () => {
+    new import_obsidian6.Setting(el).setName(t("settings.cache.purge-stale")).setDesc(t("settings.cache.purge-stale.desc")).addButton((b) => {
+      b.setButtonText(t("settings.cache.purge-stale")).setDisabled(s.looseCacheKey).onClick(async () => {
         const res = await this.plugin.purgeStaleCacheEntries();
         new import_obsidian6.Notice(`UUT\uFF1A${res.message}`);
         await this.renderTabs();
-      })
-    );
+      });
+    });
     new import_obsidian6.Setting(el).setName(t("settings.cache.clear")).setDesc(t("settings.cache.clear.desc")).addButton((b) => {
       var _a;
       b.setButtonText(t("settings.cache.clear"));
@@ -3748,6 +4010,12 @@ var UutSettingTab = class extends import_obsidian6.PluginSettingTab {
     new import_obsidian6.Setting(el).setName(t("settings.advanced.debug")).setDesc(t("settings.advanced.debug.desc")).addToggle(
       (toggle) => toggle.setValue(s.debugMode).onChange(async (v) => {
         s.debugMode = v;
+        await this.plugin.saveSettings();
+      })
+    );
+    new import_obsidian6.Setting(el).setName(t("settings.advanced.cost-audit-log")).setDesc(t("settings.advanced.cost-audit-log.desc")).addToggle(
+      (toggle) => toggle.setValue(s.costAuditLog).onChange(async (v) => {
+        s.costAuditLog = v;
         await this.plugin.saveSettings();
       })
     );
@@ -4031,6 +4299,8 @@ var UniversalUiTranslatorPlugin = class extends import_obsidian7.Plugin {
     /** v1.3：用量速率状态栏段（与翻译进度段独立并存） */
     this.usageBarItem = null;
     this.lastUsageBarText = "";
+    /** 1.5（F2）：上一回调的队列深度（>0→0 边沿检测；字段而非局部——refreshRuntime 重建 batcher 后状态延续） */
+    this.prevQueuePending = 0;
     /** O-1：状态栏进度提示——在途时显示剩余/已译计数，归零时短暂显示完成（data-uut 标记防自家通道拾取） */
     this.statusHideTimer = null;
     /** v1.2 A3：熔断倒计时定时器（状态栏常驻 mm:ss；到期/复位/卸载清除） */
@@ -4058,6 +4328,23 @@ var UniversalUiTranslatorPlugin = class extends import_obsidian7.Plugin {
       write: (p, d) => this.app.vault.adapter.write(p, d),
       exists: (p) => this.app.vault.adapter.exists(p)
     };
+    try {
+      let fsMod;
+      try {
+        fsMod = await import("fs");
+      } catch (e) {
+        const rq = globalThis.require;
+        if (typeof rq === "function")
+          fsMod = rq("fs");
+      }
+      const basePath = this.app.vault.adapter.basePath;
+      this.syncIO = fsMod && basePath ? {
+        writeSync: (p, d) => fsMod.writeFileSync(`${basePath}/${p}`, d, "utf8"),
+        renameSync: (f, to) => fsMod.renameSync(`${basePath}/${f}`, `${basePath}/${to}`)
+      } : { writeSync: () => void 0, renameSync: () => void 0 };
+    } catch (e) {
+      this.syncIO = { writeSync: () => void 0, renameSync: () => void 0 };
+    }
     this.requestSemaphore = new Semaphore(() => this.settings.maxConcurrentRequests);
     this.http = async (req) => {
       await this.requestSemaphore.acquire();
@@ -4128,7 +4415,16 @@ var UniversalUiTranslatorPlugin = class extends import_obsidian7.Plugin {
     this.batcher = new BatchTranslator(() => this.provider, {
       windowMs: this.settings.batchWindowMs,
       concurrency: this.settings.maxConcurrentRequests,
-      onQueueChange: (pending) => this.updateStatusBar(pending)
+      onQueueChange: (pending) => {
+        var _a2;
+        this.updateStatusBar(pending);
+        if (this.prevQueuePending > 0 && pending === 0 && this.cache.pendingWrites > 0) {
+          const last = (_a2 = this.cache.stats().lastFlushAt) != null ? _a2 : 0;
+          if (Date.now() - last >= 5e3)
+            void this.cache.flush();
+        }
+        this.prevQueuePending = pending;
+      }
     });
     this.usageTracker = new UsageTracker(this.io, `${pluginDir}/usage.json`);
     this.coordinatorOptions = {
@@ -4143,6 +4439,17 @@ var UniversalUiTranslatorPlugin = class extends import_obsidian7.Plugin {
       monthlyCharBudget: this.settings.monthlyCharBudget,
       // v1.1.5：cacheEnabled 接线（此前为死配置，缓存读写始终生效）
       isCacheEnabled: () => this.settings.cacheEnabled,
+      // 1.5（B3）：宽松缓存键开关（开时键去引擎/模型维度，跨模型复用译文）
+      isLooseCacheKey: () => this.settings.looseCacheKey,
+      // 1.6（E1）：dom 高峰降级（效率档）——队列深度 > 30 时 dom 兜底通道暂停发新 API 请求
+      // （仅回写已缓存内容）。必须经 this 调用期取 batcher：refreshRuntime 会重建实例，
+      // 构造期捕获会读到旧实例（冷读终审钉死的装配红线）
+      shouldThrottleDom: () => {
+        var _a2, _b;
+        return this.settings.mode === "efficiency" && ((_b = (_a2 = this.batcher) == null ? void 0 : _a2.pendingCount()) != null ? _b : 0) > 30;
+      },
+      // 1.6（F）：成本审计日志（默认关）——懒闭包实时读 settings，开关热生效
+      isCostAuditLog: () => this.settings.costAuditLog,
       // 4.2.2 错误分类：Key 失效（401/403）立即引导，不等熔断
       onAuthFailure: () => new import_obsidian7.Notice(t("notice.auth-failed")),
       // v1.1.8：预算超限提示（types.ts 承诺的"超限提示"此前未实现，纯静默 = 用户实测"按钮失效"头号嫌疑）
@@ -4192,7 +4499,9 @@ var UniversalUiTranslatorPlugin = class extends import_obsidian7.Plugin {
     (_e = this.marketplacePatcher) == null ? void 0 : _e.deactivate();
     (_f = this.windowHook) == null ? void 0 : _f.deactivate();
     void this.batcher.flush();
-    void this.cache.flush();
+    if (!this.cache.flushSync(this.syncIO)) {
+      void this.cache.flush();
+    }
     void this.usageTracker.flush();
   }
   async saveSettings() {
@@ -4322,6 +4631,9 @@ var UniversalUiTranslatorPlugin = class extends import_obsidian7.Plugin {
     if (!this.provider) {
       return { ok: false, message: t("common.purge-no-engine") };
     }
+    if (this.settings.looseCacheKey) {
+      return { ok: false, message: t("status.cache-purge-loose") };
+    }
     const model = (_a = this.provider.modelId) != null ? _a : "";
     const removed = this.cache.purgeMismatched(
       this.provider.id,
@@ -4401,7 +4713,16 @@ var UniversalUiTranslatorPlugin = class extends import_obsidian7.Plugin {
     this.batcher = new BatchTranslator(() => this.provider, {
       windowMs: this.settings.batchWindowMs,
       concurrency: this.settings.maxConcurrentRequests,
-      onQueueChange: (pending) => this.updateStatusBar(pending)
+      onQueueChange: (pending) => {
+        var _a2;
+        this.updateStatusBar(pending);
+        if (this.prevQueuePending > 0 && pending === 0 && this.cache.pendingWrites > 0) {
+          const last = (_a2 = this.cache.stats().lastFlushAt) != null ? _a2 : 0;
+          if (Date.now() - last >= 5e3)
+            void this.cache.flush();
+        }
+        this.prevQueuePending = pending;
+      }
     });
     this.coordinatorOptions.targetLang = this.settings.targetLang;
     this.coordinatorOptions.glossary = this.settings.glossary;
@@ -4451,7 +4772,15 @@ var UniversalUiTranslatorPlugin = class extends import_obsidian7.Plugin {
       this.settingPatcher.activate();
     }
     if (on.dom && !this.domPatcher) {
-      this.domPatcher = new DOMPatcher(this.coordinator, format, isBilingual, debug, this.app);
+      this.domPatcher = new DOMPatcher(
+        this.coordinator,
+        format,
+        isBilingual,
+        debug,
+        this.app,
+        void 0,
+        () => this.settings.mode === "efficiency"
+      );
       this.domPatcher.activate();
     }
     if (on.marketplace !== false && !this.marketplacePatcher) {
