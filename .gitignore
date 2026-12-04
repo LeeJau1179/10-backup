@@ -20,3 +20,4 @@ __pycache__/
 *.pyc
 Thumbs.db
 .DS_Store
+/StoryLine/逆世书/*/System/stats.json
