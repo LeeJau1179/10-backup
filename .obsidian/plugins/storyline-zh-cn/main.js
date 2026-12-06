@@ -573,7 +573,39 @@ const TRANSLATIONS = {
   "Approach to the Inmost Cave": "接近隐秘深处",
   "Shields Up": "竖起心防",
   "Write scene references as wikilinks": "将场景引用写为双链",
-  "wikilink": "双链"
+  "wikilink": "双链",
+  "Saved Presets": "已保存的预设",
+  "+ save current": "+ 保存当前预设",
+  "Clear all filters": "清除所有筛选",
+  "Session (since project opened)": "本次会话（自打开项目以来）",
+  "Status breakdown": "状态分布",
+  "Act balance": "幕次占比",
+  "Daily activity": "每日活动",
+  "Recent scene milestones": "最近场景里程碑",
+  "Pov distribution": "视角分布",
+  "Character scene coverage": "人物场景覆盖",
+  "Location frequency": "地点出现频率",
+  "Character — chapter heatmap": "人物—章节热力图",
+  "Avg scene length per act": "各幕平均场景长度",
+  "word count distribution": "字数分布",
+  "Pacing coach": "节奏指导",
+  "Dialogue vs narrative": "对话与叙述",
+  "Chapter word counts": "各章字数",
+  "Chapter word goals": "各章字数目标",
+  "Setups": "铺垫",
+  "Payoffs": "回收",
+  "Links": "链接",
+  "Echo Finder": "重复表达检查",
+  "Finding echoes…": "正在检查重复表达…",
+  "Folder Word Counts": "文件夹字数统计",
+  "Warnings": "警告",
+  "Setup/Payoff": "铺垫 / 回收",
+  "Structure": "结构",
+  "Project Info": "项目信息",
+  "idea, outlined, draft, written, revised, final": "想法、大纲、草稿、已写完、已修订、终稿",
+  "Custom metadata fields": "自定义元数据字段",
+  "StoryLine version": "StoryLine 版本",
+  "BCP-47 tag used for word counting, reading time, dialogue %, stop-word filtering and PDF line wrapping. Choose Auto-detect to infer the script from manuscript text. Existing projects that still use the old default are updated too; otherwise set per-project by editing `language:` in the project frontmatter.": "用于字数统计、阅读时间、对话占比、停用词过滤和 PDF 换行的 BCP-47 语言标签。选择“自动检测”可根据正文文本推断文字系统。使用旧默认值的现有项目也会更新；也可编辑项目 Frontmatter 中的 `language:` 按项目设置。"
 };
 
 const TEXT_SKIP_SELECTORS = [
@@ -710,28 +742,114 @@ class StoryLineChinesePlugin extends Plugin {
   dynamicTranslation(text) {
     let match = text.match(/^Current:\s*/i);
     if (match) return `当前：${text.slice(match[0].length)}`;
+    match = text.match(/^Project:\s*/i);
+    if (match) return `项目：${text.slice(match[0].length)}`;
     match = text.match(/^Save color settings into "(.+)" instead of using the global defaults\.$/);
     if (match) return `将颜色设置保存到“${match[1]}”，而不使用全局默认设置。`;
+    match = text.match(/^(\d{4}年\d{1,2}月\d{1,2}日星期[一二三四五六日]):\s*([\d,]+) words$/);
+    if (match) return `${match[1]}：${match[2]} 字`;
+    match = text.match(/^Chapter\s+(\d+)\.\s*([\d,]+) words, no goal set\. Set word goal\.$/i);
+    if (match) return `第 ${match[1]} 章：${match[2]} 字，未设置目标。设置字数目标。`;
+    match = text.match(/^Tracked activity only · since (\d{4}-\d{2}-\d{2})$/);
+    if (match) return `仅统计已记录活动 · 自 ${match[1]} 起`;
+    match = text.match(/^Today:\s*([\d,]+)\s*\/\s*([\d,]+) words$/i);
+    if (match) return `今天：${match[1]} / ${match[2]} 字`;
+    match = text.match(/^([\d,]+)\s*\/\s*([\d,]+) words\s*\((\d+)%\)$/i);
+    if (match) return `${match[1]} / ${match[2]} 字（${match[3]}%）`;
+    match = text.match(/^([\d,]+) words\s*\|\s*(\d+) active days$/i);
+    if (match) return `${match[1]} 字 | ${match[2]} 个活跃写作日`;
+    match = text.match(/^([\d,]+) words · Set goal$/i);
+    if (match) return `${match[1]} 字 · 设置目标`;
+    match = text.match(/^(\d+) of (\d+) goals set$/i);
+    if (match) return `已设置 ${match[1]} / ${match[2]} 个目标`;
+    match = text.match(/^Show (\d+) more…$/i);
+    if (match) return `显示其余 ${match[1]} 项…`;
+    match = text.match(/^SCENE LENGTH OUTLIERS \((\d+)\)$/i);
+    if (match) return `场景长度异常值（${match[1]}）`;
+    match = text.match(/^SETUP → PAYOFF CHAINS \((\d+) LINKS\)$/i);
+    if (match) return `铺垫 → 回收链（${match[1]} 条链接）`;
     match = text.match(/^\+ New chapter \((\d+)\)$/i);
     if (match) return `+ 新建章节（${match[1]}）`;
-    match = text.match(/^(\d[\d,]*) scenes?$/i);
+    match = text.match(/^(Plotlines|Chapters|Characters|Locations|Scenes) \((\d+)\)$/i);
+    if (match) {
+      const labels = { plotlines: "故事线", chapters: "章节", characters: "人物", locations: "地点", scenes: "场景" };
+      return `${labels[match[1].toLowerCase()]}（${match[2]}）`;
+    }
+    match = text.match(/^(\d[\d,]*) scenes? · ([\d,]+) words?$/i);
+    if (match) return `${match[1]} 个场景 · ${match[2]} 字`;
+    match = text.match(/^(\d[\d,]*) scenes? · ([\d,]+) characters?$/i);
+    if (match) return `${match[1]} 个场景 · ${match[2]} 个字符`;
+    match = text.match(/^([\d,]+) words? · ([\d,]+) documents?$/i);
+    if (match) return `${match[1]} 字 · ${match[2]} 个文档`;
+    match = text.match(/^(\d+) errors?$/i);
+    if (match) return `${match[1]} 个错误`;
+    match = text.match(/^(\d+) warnings?$/i);
+    if (match) return `${match[1]} 个警告`;
+    match = text.match(/^(\d+) info$/i);
+    if (match) return `${match[1]} 条信息`;
+    match = text.match(/^(\d+) scene\(s\) have no POV character assigned$/i);
+    if (match) return `${match[1]} 个场景未分配视角人物`;
+    match = text.match(/^(\d+) scene\(s\) have no plotline tags$/i);
+    if (match) return `${match[1]} 个场景没有故事线标签`;
+    match = text.match(/^Act imbalance: Act (\d+) has (\d+) scenes vs Act (\d+) with (\d+) scenes \(([\d.]+)× ratio\)$/i);
+    if (match) return `幕次不均衡：第 ${match[1]} 幕有 ${match[2]} 个场景，第 ${match[3]} 幕有 ${match[4]} 个场景（相差 ${match[5]} 倍）`;
+    match = text.match(/^(\d[\d,]*) (?:sc|scenes?)$/i);
     if (match) return `${match[1]} 个场景`;
     match = text.match(/^(\d[\d,]*) words?$/i);
     if (match) return `${match[1]} 字`;
     match = text.match(/^(\d[\d,]*) characters?$/i);
     if (match) return `${match[1]} 个字符`;
+    match = text.match(/^(\d+(?:\.\d+)?)kw$/i);
+    if (match) return `${match[1]} 千字`;
+    match = text.match(/^(\d+(?:\.\d+)?)w$/i);
+    if (match) return `${match[1]} 字`;
+    match = text.match(/^(\d+)h\s*(\d+)m$/i);
+    if (match) return `${match[1]} 小时 ${match[2]} 分钟`;
+    match = text.match(/^(\d+)h$/i);
+    if (match) return `${match[1]} 小时`;
+    match = text.match(/^(\d+)\s*min$/i);
+    if (match) return `${match[1]} 分钟`;
+    match = text.match(/^(\d+)\s*wpm$/i);
+    if (match) return `${match[1]} 字/分钟`;
+    match = text.match(/^(\d+) days?$/i);
+    if (match) return `${match[1]} 天`;
+    match = text.match(/^(\d+(?:\.\d+)?)% complete$/i);
+    if (match) return `已完成 ${match[1]}%`;
+    match = text.match(/^(\d+) POV$/i);
+    if (match) return `${match[1]} 个视角场景`;
+    match = text.match(/^([\d,]+) scenes? \(avg ([\d,]+) words?\)$/i);
+    if (match) return `${match[1]} 个场景（平均 ${match[2]} 字）`;
+    match = text.match(/^([\d,]+) avg$/i);
+    if (match) return `平均 ${match[1]} 字`;
+    match = text.match(/^Median:\s*([\d,]+) words · Flagged outside (.+) range$/i);
+    if (match) return `中位数：${match[1]} 字 · 标记超出 ${match[2]} 范围的场景`;
+    match = text.match(/^—\s*([\d,]+) words$/);
+    if (match) return `— ${match[1]} 字`;
+    match = text.match(/^(.+?) — ([\d,]+) words$/);
+    if (match) return `${match[1]} — ${match[2]} 字`;
     match = text.match(/^POV:\s*/i);
     if (match) return `视角：${text.slice(match[0].length)}`;
+    match = text.match(/^A(\d+)C(.*)$/);
+    if (match) {
+      const chapter = match[2] === "?" ? "未定章" : /^\d+$/.test(match[2]) ? `第 ${match[2]} 章` : match[2] || "未分章";
+      return `第 ${match[1]} 幕 · ${chapter}`;
+    }
+    const structureSuffix = (suffix) => suffix
+      .replace(/^:\s*/, "：")
+      .replace(/\s*\((\d+) scenes?\)\s*$/i, "（$1 个场景）")
+      .replace(/\s*\((\d+)\)\s*$/, "（$1）");
     match = text.match(/^Act\s+(\d+)(.*)$/i);
+    if (match) return `第 ${match[1]} 幕${structureSuffix(match[2])}`;
+    match = text.match(/^(?:Chapter|Ch)\s+(\d+)(.*)$/i);
+    if (match) return `第 ${match[1]} 章${structureSuffix(match[2])}`;
+    match = text.match(/^(?:Chapter|Ch)\s+(.+)$/i);
     if (match) {
-      const suffix = match[2].replace(/^:\s*/, "：").replace(/\s*\((\d+) scenes?\)\s*$/i, "（$1 个场景）").replace(/\s*\((\d+)\)\s*$/, "（$1）");
-      return `第 ${match[1]} 幕${suffix}`;
+      const exact = this.dictionary.get(text);
+      if (exact) return exact;
+      return `章节：${match[1]}`;
     }
-    match = text.match(/^Chapter\s+(\d+)(.*)$/i);
-    if (match) {
-      const suffix = match[2].replace(/^:\s*/, "：").replace(/\s*\((\d+) scenes?\)\s*$/i, "（$1 个场景）").replace(/\s*\((\d+)\)\s*$/, "（$1）");
-      return `第 ${match[1]} 章${suffix}`;
-    }
+    match = text.match(/^Heading (\d+)$/i);
+    if (match) return `标题 ${match[1]}`;
     match = text.match(/^(\d+) beats? · (\d+) acts?$/i);
     if (match) return `${match[1]} 个节拍 · ${match[2]} 幕`;
     return null;
@@ -784,10 +902,12 @@ class StoryLineChinesePlugin extends Plugin {
       if (result && typeof result.then === "function") {
         return result.then((value) => {
           scan();
+          plugin.scheduleSettingsScan();
           return value;
         });
       }
       scan();
+      plugin.scheduleSettingsScan();
       return result;
     };
     tab.display = wrapped;
@@ -983,7 +1103,7 @@ class StoryLineChinesePlugin extends Plugin {
         this.mark(tab.containerEl);
         this.translateTree(tab.containerEl);
       }
-    }, 0);
+    }, 50);
   }
 
   observeDocument(documentRef) {
