@@ -327,6 +327,7 @@
     "opencode": "yolo"
   },
   "enableAutoScroll": true,
+  "enableFlavorTexts": true,
   "deferMathRenderingDuringStreaming": true,
   "pluginRenderedFenceLanguages": [],
   "expandFileEditsByDefault": false,
@@ -336,6 +337,7 @@
   "enableDualPane": true,
   "dualPaneSide": "right",
   "restoreTabsOnStartup": true,
+  "allowPluginAPIActions": false,
   "skillsSynced": false,
   "sessionManagerOrganization": "linked-content",
   "sessionManagerSort": "last-updated",
