@@ -36,7 +36,7 @@
       "modelEnvironmentType": "haiku",
       "titleModelEnvironmentType": "",
       "environmentVariables": "",
-      "environmentHash": "runtime-input:v1:dd2804d1d68b12e86da2a5aad8fce9ab63341ab5389cf5bd9721cd0e4a88232a",
+      "environmentHash": "runtime-input:v1:88354ccebe9712ded20f069f7c212ee457bae6921daac8524a5615b0e3d2bb86",
       "outputStyle": null,
       "promptSuggestions": false,
       "discoveredOutputStyles": [
@@ -129,7 +129,7 @@
       "cliPath": "",
       "cliPathsByHost": {},
       "enabled": true,
-      "environmentHash": "runtime-input:v1:65be9fd755fceb24e0d4a97b388b455fc79245d593888ed6c3a02adef11d106a",
+      "environmentHash": "runtime-input:v1:4b5063430d2775b4581b28dddeea85f285e168c33a6acadc4b650641c17a0003",
       "environmentVariables": "OPENCODE_ENABLE_EXA=1",
       "modelAliases": {},
       "preferredThinkingByModel": {},
