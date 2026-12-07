@@ -1,6 +1,6 @@
 # 场景管理与 StoryLine 操作 SOP
 
-本文件只负责**场景新建、改序、链接格式、`tags` 故事线归类与插件同步**。写正文、改文风和核对冲突见 [[StoryLine/逆世书/AGENTS]]。
+本文件只负责**场景新建、改序、改标题、链接格式、`tags` 故事线归类与插件同步**。写正文、改文风和核对冲突见 [[StoryLine/逆世书/AGENTS]]。
 
 ## 场景卡必填字段与文件名
 
@@ -53,3 +53,29 @@ sequence: 48                           # 数字，仅用于排序
    - 单次改名超 20 个时会弹窗确认，提醒用户点确认，不得绕过。
    - 插件跳过无序号前缀文件、文件名标题 ≠ `title` 的文件（如带 `(1)`）及 `Archive`。拖完后运行命令「检查场景文件名前缀（只看不改）」，被跳过的报告给用户，不自行绕过。
 7. **跨项目改序核查**：`plotgrid.json` 的 `linkedSceneId` 与 corkboard 位置仅随当前打开项目自动更新。改动非当前项目（如在今生打开时改初世）的 `sequence` 后，须检查该项目 `System/*.json` 中的场景路径是否全部存在，失效的报告给用户。
+
+## 场景改标题与 Obsidian CLI 规范
+
+### Obsidian CLI 调用硬规
+
+- **必须显式调用 `Obsidian.com`**，禁止写裸命令 `obsidian`（Git Bash 下裸命令会拉起 `Obsidian.exe` 弹出选库窗口并卡住）。
+- **必须带 `vault=Obsidian-S`**，避免多库环境下命中错误仓库。
+- **路径与引号**：`path=` 一律用**正斜杠 `/` 的库内相对路径**（禁用 `\` 或绝对路径）；含空格的 `path=`、`name=`、`to=` 整段用双引号包住。
+- **校验输出**：CLI 报错时退出码仍可能为 `0`，每次调用后须检查标准输出是否包含 `Error:`。
+
+### 改标题标准顺序
+
+前提：Obsidian 保持运行并已打开 `Obsidian-S`（且 StoryLine 处于当前项目）。禁止仅在 StoryLine 检查器改 `title`（不会改文件名，导致 `storyline-prefix-sync` 跳过该场），禁止用 shell 文件系统命令改名。
+
+1. **改场景卡文件名（保留序号前缀）**：
+   ```bash
+   Obsidian.com vault=Obsidian-S rename "path=StoryLine/逆世书/今生/Scenes/Act N/NN-NN 旧标题.md" "name=NN-NN 新标题.md"
+   ```
+   Obsidian 会更新全库链接，StoryLine 会自动同步 frontmatter `title`、其他场景的 `setup_scenes`/`payoff_scenes`、`board.json`、`plotgrid.json` 与快照路径；改完核对一眼该场 `title` 已同步为新标题。
+2. **改对应 SceneNotes 文件名**（StoryLine 不会随场景自动重命名）：
+   ```bash
+   Obsidian.com vault=Obsidian-S rename "path=StoryLine/逆世书/今生/SceneNotes/旧标题 - Notes.md" "name=新标题 - Notes.md"
+   ```
+3. **更新场景卡 frontmatter `notesFile`**：手动把 `notesFile:` 改为新路径（纯路径字符串，Obsidian 与 StoryLine 均不会自动更新）。
+4. **同步带别名链接的显示名**：全库检索 `[[NN-NN 新标题|旧标题]]`（尤其大纲与章节划分等 `Notes/`），把 `|` 右侧显示名更新为新标题。
+5. **跨项目核查**：若改动的不是 StoryLine 当前打开的项目，须检查该项目 `System/*.json` 中的场景路径是否全部有效。
