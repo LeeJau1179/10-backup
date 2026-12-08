@@ -22,3 +22,5 @@ __pycache__/
 Thumbs.db
 .DS_Store
 /StoryLine/逆世书/*/System/stats.json
+/StoryLine/逆世书/*/System/plotgrid.json
+/StoryLine/逆世书/*/System/plotlines.json
