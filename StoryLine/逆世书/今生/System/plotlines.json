@@ -1,5 +1,7 @@
 {
   "tagColors": {},
   "tagTypeOverrides": {},
-  "plotlineDescriptions": {}
+  "plotlineDescriptions": {
+    "主线": "全书唯一主线，每场都挂，作为各支线的参照"
+  }
 }
