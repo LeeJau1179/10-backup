@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Manage the iterative writing-retro ledger and render AI 语录.md."""
+"""Manage the iterative writing-retro ledger and render the retro section of 深化要素.md."""
 
 from __future__ import annotations
 
@@ -110,7 +110,7 @@ def format_item_block(item: dict[str, Any], tier_label: str) -> list[str]:
 
 
 def render_notes_markdown(state: dict[str, Any]) -> str:
-    """Render the clean AI 语录.md file from ledger state."""
+    """Render the retro-managed tiers as an embedded Markdown section."""
     cfg = state["config"]
     threshold = int(cfg.get("redline_threshold", 3))
     max_redlines = int(cfg.get("max_redlines", 8))
@@ -127,8 +127,6 @@ def render_notes_markdown(state: dict[str, Any]) -> str:
     watches.sort(key=sort_key)
 
     lines: list[str] = [
-        "# 写作问题",
-        "",
         f"> 写初稿与改稿前必读「高频红线」。累计命中达到 {threshold} 场的条目自动升入红线区（上限 {max_redlines} 条）。",
         "",
         f"## 🔴 高频红线（写初稿前必读・上限 {max_redlines} 条）",
@@ -153,14 +151,28 @@ def render_notes_markdown(state: dict[str, Any]) -> str:
     return "\n".join(lines) + "\n"
 
 
+RETRO_START = "<!-- RETRO:AUTO:START -->"
+RETRO_END = "<!-- RETRO:AUTO:END -->"
+
+
 def write_notes(repo_root: Path, state: dict[str, Any]) -> Path:
-    """Write the rendered AI 语录.md to its configured path inside the repo."""
+    """Splice the rendered retro section into the target note via RETRO markers."""
     notes_rel = state["config"]["notes_file"]
     notes_path = repo_root / notes_rel
     notes_path.parent.mkdir(parents=True, exist_ok=True)
-    content = render_notes_markdown(state)
+    block = f"{RETRO_START}\n\n{render_notes_markdown(state)}{RETRO_END}\n"
+    if notes_path.exists():
+        existing = notes_path.read_text(encoding="utf-8")
+        if RETRO_START in existing and RETRO_END in existing:
+            head = existing.split(RETRO_START, 1)[0]
+            tail = existing.split(RETRO_END, 1)[1]
+            new_text = head + block + tail
+        else:
+            new_text = existing.rstrip("\n") + "\n\n" + block
+    else:
+        new_text = block
     with notes_path.open("w", encoding="utf-8", newline="\n") as fh:
-        fh.write(content)
+        fh.write(new_text)
     return notes_path
 
 
@@ -334,7 +346,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_apply.add_argument("--stdin", action="store_true", help="Read JSON payload from stdin")
     p_apply.set_defaults(func=cmd_apply)
 
-    p_render = sub.add_parser("render", help="Rebalance tiers and render AI 语录.md")
+    p_render = sub.add_parser("render", help="Rebalance tiers and render the retro section of 深化要素.md")
     p_render.set_defaults(func=cmd_render)
 
     return parser

@@ -30,7 +30,7 @@
 | `今生/Codex/`                 | 本一层设定：Characters / Locations / Items / Culture / Lore / Organizations；Systems 空置  |
 | `今生/Scenes/Act 0–5、Act 99/` | 场景卡（成果驱动）                                                                         |
 | `今生/SceneNotes/`            | 场景笔记：节拍、边界、正文待改                                                                   |
-| `今生/Notes/`                 | 作者工作区与写作规范（文风、AI 语录、大纲、课表、排期等）                                                     |
+| `今生/Notes/`                 | 作者工作区与写作规范（文风与规则池、大纲、课表、排期等）                                                     |
 | `今生/Research/`              | 研究资料                                                                              |
 | `今生/Archive/`               | 归档场景卡                                                                             |
 | `今生/System/`                | StoryLine 插件数据（board / plotgrid / plotlines / timeline / characters / stats 等）    |
