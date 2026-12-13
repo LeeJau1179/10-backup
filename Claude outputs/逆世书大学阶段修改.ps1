@@ -18,10 +18,10 @@ Ob command 'id=storyline-prefix-sync:sync-now'
 Read-Host "如果 Obsidian 弹出「将改名 N 个场景文件」，点确认；改名完成后按回车继续"
 MustExist "$scenes/Act 2/03-135 军训·隐藏体能.md"
 
-Write-Host "== 2. 地点：苏晚住处 → 林硕租处" -ForegroundColor Cyan
-if (Test-Path -LiteralPath (Full "StoryLine/逆世书/今生/Archive/林硕租处.md")) { Ob delete 'path=StoryLine/逆世书/今生/Archive/林硕租处.md' }
-Ob rename 'path=StoryLine/逆世书/今生/Codex/Locations/苏晚住处.md' 'name=林硕租处'
-MustExist "StoryLine/逆世书/今生/Codex/Locations/林硕租处.md"
+Write-Host "== 2. 地点：苏晚住处 → 林硕住处" -ForegroundColor Cyan
+if (Test-Path -LiteralPath (Full "StoryLine/逆世书/今生/Archive/林硕住处.md")) { Ob delete 'path=StoryLine/逆世书/今生/Archive/林硕住处.md' }
+Ob rename 'path=StoryLine/逆世书/今生/Codex/Locations/苏晚住处.md' 'name=林硕住处'
+MustExist "StoryLine/逆世书/今生/Codex/Locations/林硕住处.md"
 
 Write-Host "== 3. 归档 金色生日礼物·分身卡（发卡移到 生日礼物·唯一的金卡）" -ForegroundColor Cyan
 $old = Get-ChildItem -LiteralPath (Full "$scenes/Act 2") -Filter "*金色生日礼物·分身卡.md" | Select-Object -First 1
@@ -59,7 +59,7 @@ pov: "[[许默]]"
 characters:
   - "[[苏晚]]"
   - "[[许默]]"
-location: "[[林硕租处]]"
+location: "[[林硕住处]]"
 status: idea
 synopsis: 笔记本实物卡用后，系统安排的包裹寄到；主角第一次用自己的电脑完成一项具体的学习或摄影后期任务
 conflict: 东西到手容易，用它把活干好得靠自己
