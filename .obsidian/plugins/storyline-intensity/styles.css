@@ -1,0 +1,18 @@
+[data-sl-rank="S"] { --si-color:#EAB308; --si-label:"S"; }
+[data-sl-rank="A"] { --si-color:#A855F7; --si-label:"A"; }
+[data-sl-rank="B"] { --si-color:#3B82F6; --si-label:"B"; }
+[data-sl-rank="C"] { --si-color:#22C55E; --si-label:"C"; }
+body :is(.scene-card,.timeline-card)[data-sl-rank] {
+  background-color:color-mix(in srgb,var(--si-color) 21%,var(--background-primary)) !important;
+}
+[data-sl-rank] :is(.scene-card-title,.timeline-card-title)::before {
+  content:var(--si-label);
+  display:inline-block;
+  text-align:center;
+  font:700 .85em/1.35 var(--font-interface);
+  min-width:1.35em;
+  margin-right:.4em;
+  border-radius:4px;
+  background:color-mix(in srgb,var(--si-color) 72%,white);
+  color:#111827;
+}
