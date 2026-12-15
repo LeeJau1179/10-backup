@@ -7,6 +7,8 @@
 #       powershell -ExecutionPolicy Bypass -File re-patch-storyline.ps1
 # 打完后：在 Obsidian 里 设置 → 社区插件 → 禁用再启用 StoryLine（或重启 Obsidian）即可生效。
 
+# 仅修复看板跳底：.\re-patch-storyline.ps1 -BoardOnly
+param([switch]$BoardOnly)
 $ErrorActionPreference = "Stop"
 
 $pluginDir = "D:\Obsidian-S\.obsidian\plugins\storyline"
@@ -59,6 +61,10 @@ let C=w.filter(T=>this.shownPlotlines.has(T));C.length===0?v.createDiv({cls:"sto
 )
 
 # 先逐项检查，全部通过才写入
+if ($BoardOnly) {
+    $patches = @($patches[0])
+    if ($content -notmatch 'overscan:5,threshold:(40|1e9)\}\);\w+\.mount\(\),this\.scrollers\.push') { throw "无法定位看板虚拟滚动，未修改插件。" }
+}
 $todo = @()
 foreach ($p in $patches) {
     $oldCount = Count-Text $content $p.Old
