@@ -5,7 +5,9 @@
   "autoGenerateSequence": true,
   "defaultTargetWordCount": 800,
   "customStatuses": [],
-  "statusColors": {},
+  "statusColors": {
+    "final": "#c73333"
+  },
   "defaultView": "board",
   "defaultBoardMode": "corkboard",
   "lastBoardMode": "kanban",
