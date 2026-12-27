@@ -1,0 +1,9 @@
+{
+  "id": "storyline-plotlines-ux",
+  "name": "StoryLine 故事线增强",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "增强 StoryLine 故事线（Plotlines）地铁图体验：多选筛选面板（全选/全不选/反选/只看）、刷新保持滚动位置、按幕与场景快捷跳转。",
+  "author": "Obsidian-S",
+  "isDesktopOnly": false
+}

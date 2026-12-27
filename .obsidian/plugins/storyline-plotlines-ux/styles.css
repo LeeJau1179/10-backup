@@ -1,0 +1,561 @@
+/* StoryLine Plotlines UX Enhancer */
+
+.sl-ux-filter-btn {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 4px;
+  padding-left: 6px;
+  padding-right: 6px;
+}
+
+.sl-ux-filter-badge {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 2px 5px;
+  border-radius: 999px;
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+  font-variant-numeric: tabular-nums;
+}
+
+.sl-ux-filter-btn.is-active .sl-ux-filter-badge {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+/* Quick Jump Bar inside sticky toolbar */
+.sl-ux-jump-bar {
+  flex: 1 0 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: 6px;
+  margin-top: 2px;
+  border-top: 1px solid var(--background-modifier-border);
+  font-size: 12px;
+}
+
+.sl-ux-jump-label {
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 600;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.sl-ux-act-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.sl-ux-act-btn {
+  appearance: none;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  color: var(--text-muted);
+  border-radius: 6px;
+  padding: 2px 9px;
+  height: 24px;
+  line-height: 18px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+}
+
+.sl-ux-act-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.sl-ux-act-btn.is-active {
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+  color: var(--text-on-accent);
+  font-weight: 600;
+}
+
+.sl-ux-jump-divider {
+  width: 1px;
+  height: 16px;
+  background: var(--background-modifier-border);
+  flex-shrink: 0;
+}
+
+.sl-ux-scene-jump-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  border-radius: 6px;
+  padding: 2px 9px;
+  height: 24px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.sl-ux-scene-jump-btn:hover {
+  background: var(--background-modifier-hover);
+  border-color: var(--interactive-accent);
+}
+
+.sl-ux-scene-jump-btn svg {
+  width: 13px;
+  height: 13px;
+  color: var(--text-muted);
+}
+
+.sl-ux-position-indicator {
+  color: var(--text-muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.sl-ux-jump-spacer {
+  flex: 1 1 auto;
+}
+
+.sl-ux-filter-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.sl-ux-inline-link-btn {
+  border: 1px solid var(--background-modifier-border);
+  background: transparent;
+  color: var(--text-accent);
+  border-radius: 5px;
+  padding: 1px 7px;
+  height: 22px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.sl-ux-inline-link-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+/* Popover base (filter & scene jump) */
+.sl-ux-popover {
+  position: fixed;
+  z-index: var(--layer-popover, 60);
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: var(--text-normal);
+  font-size: 13px;
+}
+
+.sl-ux-filter-popover {
+  width: 300px;
+  max-width: calc(100vw - 24px);
+  max-height: min(480px, calc(100vh - 32px));
+}
+
+.sl-ux-jump-popover {
+  width: 360px;
+  max-width: calc(100vw - 24px);
+  max-height: min(460px, calc(100vh - 32px));
+}
+
+.sl-ux-popover-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px 8px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  gap: 8px;
+}
+
+.sl-ux-popover-title {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.sl-ux-popover-count {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  margin-left: auto;
+}
+
+.sl-ux-popover-close {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sl-ux-popover-close:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.sl-ux-popover-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px 6px;
+}
+
+.sl-ux-action-pill {
+  flex: 1 1 0;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+
+.sl-ux-action-pill:hover {
+  background: var(--background-modifier-hover);
+  border-color: var(--interactive-accent);
+}
+
+.sl-ux-popover-search-wrap {
+  padding: 4px 12px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.sl-ux-search-input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 28px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  font-size: 12px;
+}
+
+.sl-ux-search-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+}
+
+.sl-ux-only-visible-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-muted);
+  cursor: pointer;
+  user-select: none;
+}
+
+.sl-ux-popover-list {
+  overflow-y: auto;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sl-ux-tag-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.1s ease;
+}
+
+.sl-ux-tag-row:hover {
+  background: var(--background-modifier-hover);
+}
+
+.sl-ux-tag-row.is-hidden {
+  opacity: 0.58;
+}
+
+.sl-ux-tag-row input[type="checkbox"] {
+  margin: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.sl-ux-tag-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sl-ux-tag-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.sl-ux-tag-count {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.sl-ux-solo-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: 5px;
+  padding: 1px 6px;
+  font-size: 11px;
+  cursor: pointer;
+  flex-shrink: 0;
+  opacity: 0.72;
+  transition: opacity 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+.sl-ux-tag-row:hover .sl-ux-solo-btn,
+.sl-ux-solo-btn.is-active {
+  opacity: 1;
+}
+
+.sl-ux-solo-btn:hover {
+  background: var(--background-secondary-alt, var(--background-secondary));
+  border-color: var(--background-modifier-border);
+  color: var(--text-normal);
+}
+
+.sl-ux-solo-btn.is-active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.sl-ux-scene-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.1s ease;
+}
+
+.sl-ux-scene-row:hover,
+.sl-ux-scene-row.is-selected {
+  background: var(--background-modifier-hover);
+}
+
+.sl-ux-scene-row-main {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.sl-ux-scene-code {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-accent);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.sl-ux-scene-title {
+  font-size: 12.5px;
+  color: var(--text-normal);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sl-ux-scene-meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.sl-ux-scene-tag-chip {
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  line-height: 16px;
+}
+
+.sl-ux-popover-empty {
+  padding: 20px 12px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+/* All-hidden empty state */
+.sl-ux-all-hidden {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 56px 24px;
+  margin: 16px;
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: 12px;
+  background: var(--background-secondary);
+  text-align: center;
+}
+
+.sl-ux-all-hidden-icon {
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.sl-ux-all-hidden-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.sl-ux-all-hidden-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-normal);
+}
+
+.sl-ux-all-hidden-desc {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  max-width: 420px;
+}
+
+.sl-ux-all-hidden-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+/* Left sticky lane label quick actions */
+.subway-lane-label.sl-ux-lane-enhanced {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 6px 2px 5px;
+  margin-left: -5px;
+  margin-top: -2px;
+  border-radius: 6px;
+  max-width: calc(100% - 14px);
+  transition: background-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.subway-lane-label.sl-ux-lane-enhanced:hover {
+  background: var(--background-secondary);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.22);
+  z-index: 6;
+  max-width: none;
+}
+
+.sl-ux-lane-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.subway-lane-label.sl-ux-lane-enhanced:hover .sl-ux-lane-name {
+  overflow: visible;
+}
+
+.sl-ux-lane-actions {
+  display: none;
+  align-items: center;
+  gap: 2px;
+  margin-left: 2px;
+}
+
+.subway-lane-label.sl-ux-lane-enhanced:hover .sl-ux-lane-actions,
+.subway-lane-label.sl-ux-lane-enhanced.is-soloed .sl-ux-lane-actions {
+  display: inline-flex;
+}
+
+.sl-ux-lane-icon-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sl-ux-lane-icon-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.sl-ux-lane-icon-btn.is-active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.sl-ux-lane-icon-btn svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* Jump pulse highlight marker over subway SVG */
+.sl-ux-jump-highlight {
+  position: absolute;
+  top: 32px;
+  width: 6px;
+  border-radius: 3px;
+  background: var(--interactive-accent);
+  opacity: 0.45;
+  pointer-events: none;
+  z-index: 1;
+  transform: translateX(-50%);
+  animation: sl-ux-highlight-fade 1.6s ease-out forwards;
+}
+
+@keyframes sl-ux-highlight-fade {
+  0% {
+    opacity: 0.72;
+    box-shadow: 0 0 0 6px rgba(var(--interactive-accent-rgb, 120, 120, 255), 0.25);
+  }
+  100% {
+    opacity: 0;
+    box-shadow: 0 0 0 14px rgba(var(--interactive-accent-rgb, 120, 120, 255), 0);
+  }
+}
