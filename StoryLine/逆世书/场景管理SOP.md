@@ -58,7 +58,7 @@ sequence: 48                           # 数字，仅用于排序
 ## 增删、改序与新建场景 SOP
 
 1. **新建场景卡**：可直接新建文件，写齐 frontmatter（`title`、`sequence`、`act`、`intensity`、`storyDate`、`chapter`、`pov`、`characters`、`location`、`status`、`tags` 等）并核查插件识别结果。
-2. **必填摘要与笔记**：`synopsis`、`conflict` 必写；对应 `SceneNotes` 必建且仅含 `## 节拍`、`## 边界`、`## 正文待改` 三节（内容可留空），写法见 [[StoryLine/逆世书/AGENTS]]「场景卡与 SceneNotes」。
+2. **必填摘要与笔记**：`synopsis`、`conflict` 必写；对应 `SceneNotes` 必建且仅含 `## 节拍`、`## 边界`、`## 正文待改` 三个二级标题。占位时内容可留空，设计节拍时按[[全文 场景搭建 多维叙事场景构建模板|节拍设计与深化共同规范]]将四段写入 `## 节拍`。字段分工见 [[StoryLine/逆世书/AGENTS]]「场景卡与 SceneNotes」。
 3. **插入占位序号**：插在 `seq N` 与 `seq N+1` 之间时，`sequence` 填 `N.5`，文件名 `NN-N.5 标题.md`（如 `02-85.5 标题.md`）。
 4. **改序只改 `sequence`**：手动改序只改 frontmatter `sequence`，不动 `title`，**agent 不再手动改文件名前缀**。
 5. **提醒用户去 UI 拖动归整**：新建或插序后必须提醒用户去 StoryLine UI 拖一下——只有手动拖动／重排才会触发 `globalResequence` 归整连续整数，自动扫描不会归整。
