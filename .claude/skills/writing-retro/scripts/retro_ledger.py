@@ -127,9 +127,9 @@ def render_notes_markdown(state: dict[str, Any]) -> str:
     watches.sort(key=sort_key)
 
     lines: list[str] = [
-        f"> 写初稿与改稿前必读「高频红线」。累计命中达到 {threshold} 场的条目自动升入红线区（上限 {max_redlines} 条）。",
+        f"> 以下高频条目用于 ChatGPT 的深化与独立验收。累计命中达到 {threshold} 场的条目自动升入红线区（上限 {max_redlines} 条）。",
         "",
-        f"## 🔴 高频红线（写初稿前必读・上限 {max_redlines} 条）",
+        f"## 🔴 高频红线（深化与独立验收・上限 {max_redlines} 条）",
     ]
 
     if not redlines:
