@@ -1,46 +1,32 @@
 # Obsidian-S 目录指引
 
-本 vault 是《逆世书》小说创作库。本文件只做**目录导航**，各层具体规则见对应子 AGENTS.md（见文末索引），不在此复述。
+先认任务，再打开命中的入口；链接是索引，不是开工前的通读清单。只问“会读哪些规则”时，列出执行者、阶段和对应资料即可，不沿链接展开细则。
 
 ## 全库铁律
 
-- 讨论或提出备选不等于授权落盘；只改作者授权的范围，保护作者与他人已有的修改。
-- **讨论不等于设定，解释不等于约束，否定旧方案不等于新增永久禁令。**
-- 改任何文件都直接改成最新内容，不留痕迹：不写来源、修订记录、日期标注、「作者定／作者对话」、「改为／删除／原来」之类的改动说明。改动历史由 git 记录。
-- 普通内容编辑和普通笔记新建可直接操作文件，不强制使用 Obsidian CLI。已有笔记的改名、移动须通过 Obsidian 应用内操作（界面、插件或 CLI，且须显式调用 `Obsidian.com vault=Obsidian-S`，禁用裸 `obsidian`），并开启自动更新内部链接；不得用文件系统改名、移动绕过链接更新。场景新建、改序与改标题见 [[StoryLine/逆世书/场景管理SOP]]。删除须走回收站，禁止永久删除。
-- 场景卡 `synopsis` 记事件及核心变化，`conflict` 记矛盾；SceneNotes 记节拍、边界和正文待改。写法见 `StoryLine/逆世书/AGENTS.md`「场景卡与 SceneNotes」。
+- 只改作者授权的范围，保护作者与他人已有修改。讨论不等于设定，解释不等于约束，否定旧方案不等于新增永久禁令。
+- 文件直接呈现最新有效内容，不留来源、修订记录、改动日期或“原来／改为／作者定”等过程说明；历史由 Git 记录。
+- 普通编辑、新建笔记可直接操作文件。已有笔记改名、移动只在开启内部链接自动更新的 Obsidian 内执行（界面、插件或 CLI）；用 CLI 必须显式调用 `Obsidian.com vault=Obsidian-S`，不用裸 `obsidian`。删除走回收站，不永久删除。
+- `.obsidian/` 配置与插件勿手改；各级 `System/` 是插件数据目录，禁止放 Markdown。
 
-## 顶层目录
+## 通用规则路由（所有工具）
 
-| 路径 | 用途 |
+本入口适用全库；`StoryLine/逆世书/AGENTS.md` 补充项目约束。Codex、今生/Notes 的子入口只负责各自目录；不在该目录但确实要维护对应资料时才按表进入。子入口不取消上层红线，进入子目录也不自动读取链接指向的文件。
+
+| 这次要做什么 | 只查对应入口 |
 | --- | --- |
-| `StoryLine/` | 小说主库（StoryLine 插件 + 《逆世书》） |
-| `小剧场.md` | 番外／小剧场对话集 |
-| `.obsidian/` | Obsidian 配置与插件（勿手改） |
-| `.opencode/` `.claude/` `.agents/` `.claudian/` `copilot/` | AI 工具配置、skills、会话（非小说内容） |
-| `.git/` `.gitignore` | 版本控制 |
+| 检查 Git、同步、导出或定位文件 | 核对实际仓库、路径和目标版本；不加载创作流程 |
+| 写正文、核排版或维护人物链接 | [[全文 格式规范]] |
+| 查资料权威、核场号或解决场景资料冲突 | [[StoryLine/逆世书/AGENTS]] |
+| 建场、改序、改标题、维护场卡／场记或标签 | [[场景管理SOP]] 的相关小节 |
+| 维护设定、人物卡，或整理 Notes | 分别查 [[StoryLine/逆世书/Codex/AGENTS]]、[[StoryLine/逆世书/今生/Notes/AGENTS]] |
 
-## 《逆世书》结构（`StoryLine/逆世书/`）
+## ChatGPT 专用规则路由
 
-| 路径                          | 用途                                                                                |
-| --------------------------- | --------------------------------------------------------------------------------- |
-| `Codex/`                    | 跨本共用设定层：Characters / Culture / Items / Locations / Lore / Organizations / Systems |
-| `System/`                   | StoryLine 插件数据（`codex-categories.json` 等），**禁止放 `.md`**                           |
-| `今生/`                       | 本一（正文主体）                                                                          |
-| `今生/Codex/`                 | 本一层设定：Characters / Locations / Items / Culture / Lore / Organizations；Systems 空置  |
-| `今生/Scenes/Act 0–5、Act 99/` | 场景卡（成果驱动）                                                                         |
-| `今生/SceneNotes/`            | 场景笔记：节拍、边界、正文待改                                                                   |
-| `今生/Notes/`                 | 作者工作区与写作规范（文风与规则池、大纲、课表、排期等）                                                     |
-| `今生/Research/`              | 研究资料                                                                              |
-| `今生/Archive/`               | 归档场景卡                                                                             |
-| `今生/System/`                | StoryLine 插件数据（board / plotgrid / plotlines / timeline / characters / stats 等）    |
-| `初世/`、`前尘/`                 | 其他故事线（当前仅 storyline 主文件 + `System/` 数据）                                           |
-| `StoryLine/Codex/`          | 空置目录（仅登记，不删）                                                                      |
+仅 ChatGPT 执行节拍、写作、润色、深化、定稿，或查询这些任务的读取范围时，查 [[ChatGPT 创作流程]] 对应的行。其他工具使用公共格式和自身流程，不因本入口加载 ChatGPT 细则。询问文件清单不是授权逐份审计。
 
-## 规范入口索引
+## 目录速查
 
-- [[StoryLine/逆世书/AGENTS]]（资料层级、场景字段、链接与落盘管理）
-- 仅当执行者是 ChatGPT 且任务涉及创作时，按 [[ChatGPT 创作流程]] 选入口；其他工具不自动继承。
-- [[StoryLine/逆世书/场景管理SOP]]（新建场景、改序、改标题、链接、`tags` 故事线与插件同步）
-- [[StoryLine/逆世书/Codex/AGENTS]]（设定层目录、命名、单一事实源、人物卡分工）
-- [[StoryLine/逆世书/今生/Notes/AGENTS]]（Notes 定位与单向依赖）
+- `StoryLine/逆世书/` 为主项目：`Codex/` 放跨本设定；`今生/` 为本一，含本一设定（`Codex/`）、场卡（`Scenes/Act 0–5、Act 99/`）、场记（`SceneNotes/`）、校历与作者笔记（`Notes/`）、研究（`Research/`）、归档（`Archive/`）和插件数据（`System/`）。
+- `初世/`、`前尘/` 为其他故事线（各含 storyline 主文件与 `System/`）；`StoryLine/Codex/` 空置，不删除。设定分类和 Systems 归位见设定维护入口。
+- `小剧场.md` 收番外与小剧场；`.opencode/`、`.claude/`、`.agents/`、`.claudian/`、`copilot/` 为工具配置，`.git/` 与 `.gitignore` 属版本控制，不是小说内容。
