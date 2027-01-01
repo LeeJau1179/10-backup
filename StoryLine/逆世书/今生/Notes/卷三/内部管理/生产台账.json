@@ -1061,12 +1061,13 @@
       "run_id": "V2-03-20270101-02-EXISTING",
       "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 现有剧情评估（102场）.md",
       "version": "V1.0",
-      "commit": null,
+      "commit": "c6b5f8710dae6099629681a48d9de9cfc4d06a37",
       "effect": "待核对",
       "depends_on": [
         "V2-03-01-V1"
       ],
-      "current": true
+      "current": true,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 现有剧情评估（102场）.md"
     },
     {
       "id": "V2-03-02-EXISTING-OUTLINE-V1.4",
@@ -1076,12 +1077,13 @@
       "run_id": "V2-03-20270101-02-EXISTING",
       "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.4（既有剧情重构·待确认）.md",
       "version": "V1.4",
-      "commit": null,
+      "commit": "c6b5f8710dae6099629681a48d9de9cfc4d06a37",
       "effect": "待核对",
       "depends_on": [
         "V2-03-01-V1"
       ],
-      "current": true
+      "current": true,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.4（既有剧情重构·待确认）.md"
     }
   ],
   "facts": [],
