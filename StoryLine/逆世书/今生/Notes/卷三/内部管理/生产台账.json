@@ -995,12 +995,27 @@
       "path": "StoryLine/逆世书/今生/Notes/档案/卷三 故事线总纲.md",
       "version": "V1.1",
       "commit": "4d69a49faba977d3f61196119057d8648be367a0",
-      "effect": "有效",
+      "effect": "待核对",
       "depends_on": [
         "V2-03-01-V1"
       ],
       "current": true,
       "delivered_path": "StoryLine/逆世书/今生/Notes/档案/卷三 故事线总纲.md"
+    },
+    {
+      "id": "V2-03-03-LIST-V1",
+      "scope": "V2",
+      "role": "03",
+      "slot": "V2-03-03-LIST",
+      "run_id": "V2-03-20270101-03-LIST",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/03/卷三 新场景清单 V1.0.md",
+      "version": "V1.0",
+      "commit": null,
+      "effect": "待核对",
+      "depends_on": [
+        "V2-03-02-V1.1"
+      ],
+      "current": true
     }
   ],
   "facts": [],
@@ -1031,7 +1046,7 @@
       "role": "02",
       "rule": "J2",
       "title": "卷三故事线总纲",
-      "status": "已放行",
+      "status": "作者逐线核对中",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1045,7 +1060,7 @@
       "rounds": 2,
       "returns": 1,
       "agent": "formal_vol3_02",
-      "alignment": "A档发现两处知情越界（王倩、林北川与苏家调查）；退02一次、V1.1局部修正通过。有效总纲原样入档，分卷主轴引用确认，未更改旧场安排。"
+      "alignment": "A档发现两处知情越界（王倩、林北川与苏家调查）；退02一次、V1.1局部修正通过。有效总纲原样入档，分卷主轴引用确认，未更改旧场安排。；作者19:17提出许默线四处含混及暑假卷界问题，重新核对，暂不向下放行。"
     },
     {
       "id": "V2-03-20270101-03-LIST",
@@ -1053,7 +1068,7 @@
       "role": "03",
       "rule": "C3",
       "title": "卷三第一步：新场景清单",
-      "status": "正在生产",
+      "status": "已交付，暂停定盘",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1067,7 +1082,8 @@
       "rounds": 2,
       "returns": 0,
       "agent": "formal_vol3_03_list",
-      "technical_retry": "首轮读取隔离包控制台中文编码失败，未产出；第二轮仅重读同一文件。非内容退回"
+      "technical_retry": "首轮读取隔离包控制台中文编码失败，未产出；第二轮仅重读同一文件。非内容退回",
+      "alignment": "62场V1.0原样保存；作者重新核对02许默线，暂停B档定盘和03第二步。不得作为正式场景清单使用。"
     }
   ],
   "issues": [
