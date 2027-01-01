@@ -12,8 +12,8 @@
     {
       "id": "S-03fd65a00a11",
       "scope": "原仓库",
-      "title": "03-147 年前家常·今年少个人",
-      "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-147 年前家常·今年少个人.md",
+      "title": "03-147 年前家常·插不上手",
+      "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-147 年前家常·插不上手.md",
       "predecessors": []
     },
     {
@@ -694,6 +694,13 @@
       "title": "03-244 军训前夜·屋里的东西",
       "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-244 军训前夜·屋里的东西.md",
       "predecessors": []
+    },
+    {
+      "id": "S-f182eee67ee6",
+      "scope": "原仓库",
+      "title": "03-146.5 置办年货·这个真不用",
+      "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-146.5 置办年货·这个真不用.md",
+      "predecessors": []
     }
   ],
   "artifacts": [
@@ -702,47 +709,50 @@
       "role": "01",
       "scope": "R1历史",
       "slot": "R1-01",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 卷级创作任务书 V0.2（格式版）.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/卷三 卷级创作任务书 V0.2（格式版）.md",
       "version": "V0.2",
       "commit": "0f33f45f",
       "effect": "历史批准",
       "depends_on": [],
-      "current": false
+      "current": false,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 卷级创作任务书 V0.2（格式版）.md"
     },
     {
       "id": "R1-02",
       "role": "02",
       "scope": "R1历史",
       "slot": "R1-02",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V0.2.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/卷三 故事线总纲 V0.2.md",
       "version": "V0.2",
       "commit": "0f33f45f",
       "effect": "历史留档",
       "depends_on": [
         "R1-01"
       ],
-      "current": false
+      "current": false,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V0.2.md"
     },
     {
       "id": "R1-03-list",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-list",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 场景清单 V0.2.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/卷三 场景清单 V0.2.md",
       "version": "V0.2",
       "commit": "0f33f45f",
       "effect": "历史留档",
       "depends_on": [
         "R1-02"
       ],
-      "current": false
+      "current": false,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 场景清单 V0.2.md"
     },
     {
       "id": "R1-03-146",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-146",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-146 回家·睡到自然醒 场记 V0.2.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-146 回家·睡到自然醒 场记 V0.2.md",
       "version": "V0.2",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -750,14 +760,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-40b31e4f6a2d"
+      "scene_id": "S-40b31e4f6a2d",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-146 回家·睡到自然醒 场记 V0.2.md"
     },
     {
       "id": "R1-03-147",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-147",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-147 年前家常·今年少个人 场记 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-147 年前家常·今年少个人 场记 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -765,14 +776,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-03fd65a00a11"
+      "scene_id": "S-03fd65a00a11",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-147 年前家常·今年少个人 场记 V0.1.md"
     },
     {
       "id": "R1-03-148",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-148",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-148 年前回乡·我的孙子回来咯 场记 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-148 年前回乡·我的孙子回来咯 场记 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -780,14 +792,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-4bb9fbb6a18b"
+      "scene_id": "S-4bb9fbb6a18b",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-148 年前回乡·我的孙子回来咯 场记 V0.1.md"
     },
     {
       "id": "R1-03-149",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-149",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-149 京都除夕·手机里的照片 场记 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-149 京都除夕·手机里的照片 场记 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -795,14 +808,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-5ecf77e0665a"
+      "scene_id": "S-5ecf77e0665a",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-149 京都除夕·手机里的照片 场记 V0.1.md"
     },
     {
       "id": "R1-03-150",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-150",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-150 老家守岁·两头鞭炮 场记 V0.2.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-150 老家守岁·两头鞭炮 场记 V0.2.md",
       "version": "V0.2",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -810,14 +824,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-80d8651feb22"
+      "scene_id": "S-80d8651feb22",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-150 老家守岁·两头鞭炮 场记 V0.2.md"
     },
     {
       "id": "R1-03-151",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-151",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-151 初一拜年·两只红包 场记 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-151 初一拜年·两只红包 场记 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -825,14 +840,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-4dcb97828ba8"
+      "scene_id": "S-4dcb97828ba8",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-151 初一拜年·两只红包 场记 V0.1.md"
     },
     {
       "id": "R1-03-152",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-152",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-152 京都旧照·小时候的哥哥 场记 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-152 京都旧照·小时候的哥哥 场记 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -840,14 +856,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-6a706ac6bd8f"
+      "scene_id": "S-6a706ac6bd8f",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-152 京都旧照·小时候的哥哥 场记 V0.1.md"
     },
     {
       "id": "R1-03-153",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-153",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-153 正月闲居·怎么还在睡 场记 V0.2.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-153 正月闲居·怎么还在睡 场记 V0.2.md",
       "version": "V0.2",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -855,14 +872,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-ce8c12fe8f29"
+      "scene_id": "S-ce8c12fe8f29",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-153 正月闲居·怎么还在睡 场记 V0.2.md"
     },
     {
       "id": "R1-03-154",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-154",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-154 母女电话·你哥有对象吗 场记 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-154 母女电话·你哥有对象吗 场记 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -870,14 +888,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-ee19dbe637b6"
+      "scene_id": "S-ee19dbe637b6",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-154 母女电话·你哥有对象吗 场记 V0.1.md"
     },
     {
       "id": "R1-03-155",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-155",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-155 母亲生日·五十岁 场记 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-155 母亲生日·五十岁 场记 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -885,14 +904,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-40840e341a1e"
+      "scene_id": "S-40840e341a1e",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-155 母亲生日·五十岁 场记 V0.1.md"
     },
     {
       "id": "R1-03-156",
       "role": "03",
       "scope": "R1历史",
       "slot": "R1-03-156",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-156 后街休整·明早报到 场记 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/试点场记/03-156 后街休整·明早报到 场记 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "历史留档",
@@ -900,14 +920,15 @@
         "R1-03-list"
       ],
       "current": false,
-      "scene_id": "S-5bec4050af49"
+      "scene_id": "S-5bec4050af49",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/试点场记/03-156 后街休整·明早报到 场记 V0.1.md"
     },
     {
       "id": "R1-04-146",
       "role": "04",
       "scope": "R1历史",
       "slot": "R1-04-146",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/03-146 回家·睡到自然醒 草稿 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/03-146 回家·睡到自然醒 草稿 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "待修正",
@@ -915,14 +936,15 @@
         "R1-03-146"
       ],
       "current": false,
-      "scene_id": "S-40b31e4f6a2d"
+      "scene_id": "S-40b31e4f6a2d",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/03-146 回家·睡到自然醒 草稿 V0.1.md"
     },
     {
       "id": "R1-05-146",
       "role": "05",
       "scope": "R1历史",
       "slot": "R1-05-146",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/03-146 回家·睡到自然醒 深化稿 V0.1.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/旧试点/创作成果/03-146 回家·睡到自然醒 深化稿 V0.1.md",
       "version": "V0.1",
       "commit": "0f33f45f",
       "effect": "待修正",
@@ -931,7 +953,8 @@
         "R1-04-146"
       ],
       "current": false,
-      "scene_id": "S-40b31e4f6a2d"
+      "scene_id": "S-40b31e4f6a2d",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/03-146 回家·睡到自然醒 深化稿 V0.1.md"
     }
   ],
   "facts": [],
@@ -974,6 +997,13 @@
       "validation": "待验证（取消每批最低建议数）",
       "baseline": "C2",
       "role": "03"
+    },
+    {
+      "id": "M5",
+      "role": "00",
+      "baseline": "M4",
+      "issue_ids": [],
+      "validation": "管理归档路径调整；实际生产待验证"
     }
   ]
 }
