@@ -1060,7 +1060,7 @@
       "role": "02",
       "slot": "V2-03-02-EXISTING-REVIEW",
       "run_id": "V2-03-20270101-02-EXISTING",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 现有剧情评估（102场）.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270102-REWORK/02 现有剧情评估（旧102场）.md",
       "version": "V1.0",
       "commit": "c6b5f8710dae6099629681a48d9de9cfc4d06a37",
       "effect": "已被替代",
@@ -1077,7 +1077,7 @@
       "role": "02",
       "slot": "V2-03-02-EXISTING-OUTLINE",
       "run_id": "V2-03-20270101-02-EXISTING",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.4（既有剧情重构·待确认）.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270102-REWORK/02 卷三 故事线总纲 V1.4（历史）.md",
       "version": "V1.4",
       "commit": "c6b5f8710dae6099629681a48d9de9cfc4d06a37",
       "effect": "已被替代",
@@ -1093,15 +1093,15 @@
       "scope": "V2",
       "role": "02",
       "slot": "V2-03-02-EXISTING-OUTLINE",
-      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.5（既有剧情重构·待确认）.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270102-REWORK/02 卷三 故事线总纲 V1.5（作者原件）.md",
       "version": "V1.5",
       "commit": "f6f7049f",
       "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.5（既有剧情重构·待确认）.md",
-      "effect": "待核对",
+      "effect": "已被替代",
       "depends_on": [
         "V2-03-01-V1"
       ],
-      "current": true
+      "current": false
     },
     {
       "id": "V2-03-01-REWORK-V1.1",
@@ -1116,6 +1116,21 @@
       "depends_on": [],
       "current": true,
       "delivered_path": "StoryLine/逆世书/今生/Notes/档案/卷三 卷级创作任务书.md"
+    },
+    {
+      "id": "V2-03-02-REWORK-V1.6",
+      "scope": "V2",
+      "role": "02",
+      "slot": "V2-03-02-EXISTING-OUTLINE",
+      "run_id": "V2-03-20270102-REWORK-02",
+      "path": "StoryLine/逆世书/今生/Notes/档案/卷三 故事线总纲.md",
+      "version": "V1.6",
+      "commit": null,
+      "effect": "有效",
+      "depends_on": [
+        "V2-03-01-REWORK-V1.1"
+      ],
+      "current": true
     }
   ],
   "facts": [],
@@ -1248,6 +1263,52 @@
       "returns": 0,
       "agent": "vol3_rework_01",
       "alignment": "Astra原稿核验通过，保留卷主题和无冲突事实，修正身份、安琪先、主动告知、5/7恋情及卷四承接；00原样写入正式档案。"
+    },
+    {
+      "id": "V2-03-20270102-REWORK-02",
+      "scope": "V2",
+      "role": "02",
+      "rule": "J3",
+      "title": "02总纲V1.5按新任务书收口",
+      "status": "已放行",
+      "scene_ids": [],
+      "model": "gpt-6.2-astra",
+      "reasoning": "ultra",
+      "rule_path": "StoryLine/逆世书/今生/Notes/卷三/Agents/02 故事编剧.md",
+      "rule_commit": "a8e7b0e6",
+      "input_refs": [
+        "V2-03-01-REWORK-V1.1",
+        "V2-03-02-AUTHOR-V1.5"
+      ],
+      "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270102-REWORK/00 返工指派及验收.md",
+      "packet_base": "a8e7b0e6",
+      "rounds": 1,
+      "returns": 0,
+      "agent": "vol3_rework_02",
+      "alignment": "作者V1.5保留实质方向，Astra收口V1.6核验原文。正式档案及Codex指针已统一，旧来源归档。室友具体未决不自行定，03按现行132场增量核对。"
+    },
+    {
+      "id": "V2-03-20270102-REWORK-03",
+      "scope": "V2",
+      "role": "03",
+      "rule": "C3",
+      "title": "03 现行132场增量差异返工",
+      "status": "正在生产",
+      "scene_ids": [],
+      "model": "gpt-6.2-astra",
+      "reasoning": "ultra",
+      "rule_path": "StoryLine/逆世书/今生/Notes/卷三/Agents/03 分场编剧.md",
+      "rule_commit": "a8e7b0e6",
+      "input_refs": [
+        "V2-03-01-REWORK-V1.1",
+        "V2-03-02-REWORK-V1.6"
+      ],
+      "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270102-REWORK/00 返工指派及验收.md",
+      "packet_base": "a8e7b0e6",
+      "rounds": 1,
+      "returns": 0,
+      "agent": "vol3_rework_03",
+      "alignment": "已实际派发，现行132场逐场核对；卡片及场记差异通过临时staging/manifest交00，原正文和状态保护，禁止重新改序。"
     }
   ],
   "issues": [
@@ -1295,9 +1356,9 @@
         "V2-03-02-V1.1",
         "V2-03-03-LIST-V1"
       ],
-      "status": "待作者复核",
+      "status": "已关闭",
       "fix": "J3重构总纲；作者先对齐，03暂停。",
-      "verification": "依据现有场景、场记、任务书与权威资料重构两份候选，等待作者判断口味及关键取舍，不自动放行。"
+      "verification": "作者V1.5重构后另行新V1.6收口，旧隔离稿和102场评估退出创作入口；内容返修转I-004。"
     },
     {
       "id": "V2-03-I-003",
@@ -1321,12 +1382,14 @@
       "title": "本一身份、恋情及苏然知情方式改变，旧01与02遗留旧结论，现132场需增量核对",
       "affected": [
         "V2-03-01-V1",
-        "V2-03-02-AUTHOR-V1.5"
+        "V2-03-02-AUTHOR-V1.5",
+        "V2-03-01-REWORK-V1.1",
+        "V2-03-02-REWORK-V1.6"
       ],
       "source": "作者2027-01-02 00:04重构及00:07批准返工方案",
       "status": "返修中",
       "fix": "01局部→02总纲收口→03逐场差异，保护正文状态",
-      "verification": "待实际结果及字段核对"
+      "verification": "01/02修正已完成并对齐；03实际核查待返回。"
     }
   ],
   "decisions": [],
