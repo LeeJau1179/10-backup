@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "production_state": "暂停（尚未启动 V2 生产）",
+  "production_state": "正式生产（01已放行；02待派）",
   "scenes": [
     {
       "id": "S-40b31e4f6a2d",
@@ -955,10 +955,44 @@
       "current": false,
       "scene_id": "S-40b31e4f6a2d",
       "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/03-146 回家·睡到自然醒 深化稿 V0.1.md"
+    },
+    {
+      "id": "V2-03-01-V1",
+      "scope": "V2",
+      "role": "01",
+      "slot": "V2-03-01",
+      "run_id": "V2-03-20270101-01",
+      "path": "StoryLine/逆世书/今生/Notes/档案/卷三 卷级创作任务书.md",
+      "version": "V1.0",
+      "commit": null,
+      "effect": "有效",
+      "depends_on": [],
+      "current": true
     }
   ],
   "facts": [],
-  "runs": [],
+  "runs": [
+    {
+      "id": "V2-03-20270101-01",
+      "scope": "V2",
+      "role": "01",
+      "rule": "D2",
+      "title": "卷三全卷级任务书",
+      "status": "已放行",
+      "scene_ids": [],
+      "model": "gpt-6.2-astra",
+      "reasoning": "ultra",
+      "rule_path": "StoryLine/逆世书/今生/Notes/卷三/Agents/01 总编剧.md",
+      "rule_commit": "961733fa",
+      "input_refs": [],
+      "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/01/01 派发包.md",
+      "packet_base": "961733fa",
+      "rounds": 1,
+      "returns": 0,
+      "agent": "formal_vol3_01",
+      "alignment": "A档无硬冲突；任务书原文已入档，《本一·分卷主轴》已实际新增准确链接，现有规则与锁定事实一致。待绑定交付提交后派02。"
+    }
+  ],
   "issues": [
     {
       "id": "R1-I-001",
