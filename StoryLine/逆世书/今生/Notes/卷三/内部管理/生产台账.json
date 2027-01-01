@@ -1052,6 +1052,36 @@
       "current": false,
       "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.3（待确认）.md",
       "archive_reason": "作者19:47撤回历史总纲，禁止作为当前创作输入；保留原交付基准。"
+    },
+    {
+      "id": "V2-03-02-EXISTING-REVIEW-V1",
+      "scope": "V2",
+      "role": "02",
+      "slot": "V2-03-02-EXISTING-REVIEW",
+      "run_id": "V2-03-20270101-02-EXISTING",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 现有剧情评估（102场）.md",
+      "version": "V1.0",
+      "commit": null,
+      "effect": "待核对",
+      "depends_on": [
+        "V2-03-01-V1"
+      ],
+      "current": true
+    },
+    {
+      "id": "V2-03-02-EXISTING-OUTLINE-V1.4",
+      "scope": "V2",
+      "role": "02",
+      "slot": "V2-03-02-EXISTING-OUTLINE",
+      "run_id": "V2-03-20270101-02-EXISTING",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.4（既有剧情重构·待确认）.md",
+      "version": "V1.4",
+      "commit": null,
+      "effect": "待核对",
+      "depends_on": [
+        "V2-03-01-V1"
+      ],
+      "current": true
     }
   ],
   "facts": [],
@@ -1149,7 +1179,7 @@
       "role": "02",
       "rule": "J3",
       "title": "既有剧情重构专项（非初创隔离）",
-      "status": "正在生产",
+      "status": "已交付，待作者对齐",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1163,7 +1193,7 @@
       "rounds": 1,
       "returns": 0,
       "agent": "vol3_02_existing_story",
-      "alignment": "作者本次解除旧场隔离，实际允许阅读全卷现有情节并独立评估、重构；不改变初创规则。两份候选待作者确认。"
+      "alignment": "实际独立核对ca9bae6d的102场与对应102场记；交件核至2901da00场景基线不变。两份原件字节核验，逐场102/102标题一致；保留61、调整15、压缩17、并入8、撤独场1。未读旧总纲；候选未放行。"
     }
   ],
   "issues": [
@@ -1211,9 +1241,9 @@
         "V2-03-02-V1.1",
         "V2-03-03-LIST-V1"
       ],
-      "status": "返修中",
+      "status": "待作者复核",
       "fix": "J3重构总纲；作者先对齐，03暂停。",
-      "verification": "作者指出J3仍生造细节，改为既有作品重构专项；待实际评估及候选。"
+      "verification": "依据现有场景、场记、任务书与权威资料重构两份候选，等待作者判断口味及关键取舍，不自动放行。"
     },
     {
       "id": "V2-03-I-003",
