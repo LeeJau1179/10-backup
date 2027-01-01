@@ -1004,6 +1004,13 @@
       "baseline": "M4",
       "issue_ids": [],
       "validation": "管理归档路径调整；实际生产待验证"
+    },
+    {
+      "id": "M6",
+      "role": "00",
+      "baseline": "M5",
+      "issue_ids": [],
+      "validation": "档案与 Codex 双向对齐；实际生产待验证"
     }
   ]
 }
