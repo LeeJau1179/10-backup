@@ -1111,10 +1111,11 @@
       "run_id": "V2-03-20270102-REWORK-01",
       "path": "StoryLine/逆世书/今生/Notes/档案/卷三 卷级创作任务书.md",
       "version": "V1.1",
-      "commit": null,
+      "commit": "e39b5230bdb7015873b8a0299126cef6784ca89b",
       "effect": "有效",
       "depends_on": [],
-      "current": true
+      "current": true,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/档案/卷三 卷级创作任务书.md"
     }
   ],
   "facts": [],
