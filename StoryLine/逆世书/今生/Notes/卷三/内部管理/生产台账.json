@@ -1047,7 +1047,7 @@
       "role": "02",
       "rule": "J2",
       "title": "卷三故事线总纲",
-      "status": "作者逐线核对中",
+      "status": "返修，J2成果待替代",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1061,7 +1061,7 @@
       "rounds": 2,
       "returns": 1,
       "agent": "formal_vol3_02",
-      "alignment": "A档发现两处知情越界（王倩、林北川与苏家调查）；退02一次、V1.1局部修正通过。有效总纲原样入档，分卷主轴引用确认，未更改旧场安排。；作者19:17提出许默线四处含混及暑假卷界问题，重新核对，暂不向下放行。"
+      "alignment": "A档发现两处知情越界（王倩、林北川与苏家调查）；退02一次、V1.1局部修正通过。有效总纲原样入档，分卷主轴引用确认，未更改旧场安排。；作者19:17提出许默线四处含混及暑假卷界问题，重新核对，暂不向下放行。；作者批准J3独立重构。"
     },
     {
       "id": "V2-03-20270101-03-LIST",
@@ -1069,7 +1069,7 @@
       "role": "03",
       "rule": "C3",
       "title": "卷三第一步：新场景清单",
-      "status": "已交付，暂停定盘",
+      "status": "暂停，等待J3总纲",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1085,6 +1085,27 @@
       "agent": "formal_vol3_03_list",
       "technical_retry": "首轮读取隔离包控制台中文编码失败，未产出；第二轮仅重读同一文件。非内容退回",
       "alignment": "62场V1.0原样保存；作者重新核对02许默线，暂停B档定盘和03第二步。不得作为正式场景清单使用。"
+    },
+    {
+      "id": "V2-03-20270101-02-J3",
+      "scope": "V2",
+      "role": "02",
+      "rule": "J3",
+      "title": "卷三故事线总纲重新设计",
+      "status": "待派发",
+      "scene_ids": [],
+      "model": "gpt-6.2-astra",
+      "reasoning": "ultra",
+      "rule_path": "StoryLine/逆世书/今生/Notes/卷三/Agents/02 故事编剧.md",
+      "rule_commit": null,
+      "input_refs": [
+        "V2-03-01-V1"
+      ],
+      "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/02 J3 重构派发包.md",
+      "packet_base": "a7adfa3e",
+      "rounds": 0,
+      "returns": 0,
+      "alignment": "J3独立重构，仅用锁定任务书及隔离资料。等待作者对齐；不交03。"
     }
   ],
   "issues": [
@@ -1120,6 +1141,21 @@
       "status": "已关闭",
       "fix": "02 V1.1改为王倩只见朋友帮忙表象，林北川独立资金追踪、无苏家证件/双身份知情",
       "verification": "实际返回完整V1.1，核对两处已修，其他原样。"
+    },
+    {
+      "id": "V2-03-I-002",
+      "scope": "V2",
+      "role": "02",
+      "category": "故事设计层级与节点因果",
+      "title": "J2总纲演绎细节先行、关键事件及情感节点不足；影响03清单",
+      "source": "作者2027-01-01 19:17、19:22、19:26反馈与批准",
+      "affected": [
+        "V2-03-02-V1.1",
+        "V2-03-03-LIST-V1"
+      ],
+      "status": "返修中",
+      "fix": "J3重构总纲；作者先对齐，03暂停。",
+      "verification": "待新总纲、A档核对和作者反馈"
     }
   ],
   "decisions": [],
@@ -1153,6 +1189,15 @@
       "baseline": "M5",
       "issue_ids": [],
       "validation": "档案与 Codex 双向对齐；实际生产待验证"
+    },
+    {
+      "id": "J3",
+      "role": "02",
+      "baseline": "J2",
+      "issue_ids": [
+        "V2-03-I-002"
+      ],
+      "validation": "待J3实际成果及作者复核"
     }
   ]
 }
