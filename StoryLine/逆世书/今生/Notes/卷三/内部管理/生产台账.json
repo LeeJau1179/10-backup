@@ -1101,7 +1101,7 @@
       "role": "03",
       "rule": "C3",
       "title": "卷三第一步：新场景清单",
-      "status": "暂停，等待J3总纲",
+      "status": "暂停，等待既有剧情重构",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1124,7 +1124,7 @@
       "role": "02",
       "rule": "J3",
       "title": "卷三故事线总纲重新设计",
-      "status": "已交付，待作者对齐",
+      "status": "暂停，改既有剧情专项",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1137,8 +1137,30 @@
       "packet_base": "5bc920272434b219fede782a506c0ba9d7ebf603",
       "rounds": 2,
       "returns": 1,
-      "alignment": "V1.2原稿归档；V1.3仅改苏家／林北川独立线与丝巾承接，00核验差异无额外改动。完整候选稿待作者逐线确认，不晋升正式档案，不派03。",
+      "alignment": "V1.2原稿归档；V1.3仅改苏家／林北川独立线与丝巾承接，00核验差异无额外改动。完整候选稿待作者逐线确认，不晋升正式档案，不派03。；作者19:42认为已有作品应结合现有场景，批准以新专项重构；V1.3留存。",
       "agent": "formal_vol3_02_j3"
+    },
+    {
+      "id": "V2-03-20270101-02-EXISTING",
+      "scope": "V2",
+      "role": "02",
+      "rule": "J3",
+      "title": "既有剧情重构专项（非初创隔离）",
+      "status": "正在生产",
+      "scene_ids": [],
+      "model": "gpt-6.2-astra",
+      "reasoning": "ultra",
+      "rule_path": "StoryLine/逆世书/今生/Notes/卷三/Agents/02 故事编剧.md",
+      "rule_commit": "5bc92027",
+      "input_refs": [
+        "V2-03-01-V1"
+      ],
+      "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/02 既有剧情重构专项委托.md",
+      "packet_base": "ca9bae6d",
+      "rounds": 1,
+      "returns": 0,
+      "agent": "vol3_02_existing_story",
+      "alignment": "作者本次解除旧场隔离，实际允许阅读全卷现有情节并独立评估、重构；不改变初创规则。两份候选待作者确认。"
     }
   ],
   "issues": [
@@ -1186,9 +1208,9 @@
         "V2-03-02-V1.1",
         "V2-03-03-LIST-V1"
       ],
-      "status": "待作者复核",
+      "status": "返修中",
       "fix": "J3重构总纲；作者先对齐，03暂停。",
-      "verification": "J3候选V1.3已完成；重点/情感节点/因果是否改善，待作者确认，不宣称通过。"
+      "verification": "作者指出J3仍生造细节，改为既有作品重构专项；待实际评估及候选。"
     },
     {
       "id": "V2-03-I-003",
@@ -1244,7 +1266,7 @@
       "issue_ids": [
         "V2-03-I-002"
       ],
-      "validation": "已完成首份J3候选V1.3；规则效果待作者确认"
+      "validation": "隔离重构V1.3未满足作者要求（缺少现有剧情输入）；本轮专项给02现有资料，不改变初创J3规则。"
     }
   ]
 }
