@@ -1125,12 +1125,13 @@
       "run_id": "V2-03-20270102-REWORK-02",
       "path": "StoryLine/逆世书/今生/Notes/档案/卷三 故事线总纲.md",
       "version": "V1.6",
-      "commit": null,
+      "commit": "a3f6207efbcebd29b5227672de88657c2367ca73",
       "effect": "有效",
       "depends_on": [
         "V2-03-01-REWORK-V1.1"
       ],
-      "current": true
+      "current": true,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/档案/卷三 故事线总纲.md"
     }
   ],
   "facts": [],
