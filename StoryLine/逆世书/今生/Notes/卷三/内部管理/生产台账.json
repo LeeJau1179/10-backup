@@ -978,12 +978,13 @@
       "run_id": "V2-03-20270101-02",
       "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/已替代/卷三 故事线总纲 V1.0.md",
       "version": "V1.0",
-      "commit": null,
+      "commit": "4d69a49faba977d3f61196119057d8648be367a0",
       "effect": "已被替代",
       "depends_on": [
         "V2-03-01-V1"
       ],
-      "current": false
+      "current": false,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/已替代/卷三 故事线总纲 V1.0.md"
     },
     {
       "id": "V2-03-02-V1.1",
@@ -993,12 +994,13 @@
       "run_id": "V2-03-20270101-02",
       "path": "StoryLine/逆世书/今生/Notes/档案/卷三 故事线总纲.md",
       "version": "V1.1",
-      "commit": null,
+      "commit": "4d69a49faba977d3f61196119057d8648be367a0",
       "effect": "有效",
       "depends_on": [
         "V2-03-01-V1"
       ],
-      "current": true
+      "current": true,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/档案/卷三 故事线总纲.md"
     }
   ],
   "facts": [],
@@ -1044,6 +1046,26 @@
       "returns": 1,
       "agent": "formal_vol3_02",
       "alignment": "A档发现两处知情越界（王倩、林北川与苏家调查）；退02一次、V1.1局部修正通过。有效总纲原样入档，分卷主轴引用确认，未更改旧场安排。"
+    },
+    {
+      "id": "V2-03-20270101-03-LIST",
+      "scope": "V2",
+      "role": "03",
+      "rule": "C3",
+      "title": "卷三第一步：新场景清单",
+      "status": "待派",
+      "scene_ids": [],
+      "model": "gpt-6.2-astra",
+      "reasoning": "ultra",
+      "rule_path": "StoryLine/逆世书/今生/Notes/卷三/Agents/03 分场编剧.md",
+      "rule_commit": "961733fa",
+      "input_refs": [
+        "V2-03-02-V1.1"
+      ],
+      "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/03/03 第一步清单派发包.md",
+      "packet_base": "4d69a49f",
+      "rounds": 0,
+      "returns": 0
     }
   ],
   "issues": [
