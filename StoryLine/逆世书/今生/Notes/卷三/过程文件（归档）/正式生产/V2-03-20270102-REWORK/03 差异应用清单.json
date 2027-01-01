@@ -1,0 +1,482 @@
+[
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/回家·睡到自然醒 - Notes.md",
+    "original_sha256": "a4bc16e5ade554a9420d92f5e79ac36f499a2d246833291daf3061c182099587",
+    "new_sha256": "8a3637149392eec61d3d8d8008bfd6e871552d0e80ab5d1ac90d5c894e9422e2",
+    "reason": "修正旧场记两部手机错误；保留归家体验，按C3清楚定位。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/母女电话·你哥有对象吗 - Notes.md",
+    "original_sha256": "49ff43d389e98ae7383bc82f3d9211e6df0d9a65f74ce24e5d8a46de49522df4",
+    "new_sha256": "6a861ab9b6d3169802df3c40134fd0c698427a2c1bf5cd0a99737797ed01786d",
+    "reason": "现行边界及情节误称安琪未回国、未重逢，与147和163直接冲突。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/开学·又见面了 - Notes.md",
+    "original_sha256": "d859b0ead210141ae751121ffb373ca0c83fd5845a03085726575d6b82325385",
+    "new_sha256": "2f092b011d9009983236cf0d84661d590a25feb6ec6e668289d346f7d2263095",
+    "reason": "落实已定报到夜留宿、实物卡早于离寝，清理条件性旧案待改。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/主动邀约·留了下来 - Notes.md",
+    "original_sha256": "601c5c6008f5c505ae8f63f87f429d94f821b5d18ea93b8b5541ae12fdc6bcfb",
+    "new_sha256": "be561159df493e2e5a165af73cf09c18c541d82108bea75c56a6d65ef6f78328",
+    "reason": "已锁定留宿夜，删除仍待另择日期的旧口径。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/开学第一晚·还等她吗 - Notes.md",
+    "original_sha256": "c573069973a9b72aa3633c7e5c44edc07a09063b4c9e7478632212e043a73146",
+    "new_sha256": "3f9e6cb6ecb29e779704a6b31f72716b701691da652239a21d93f141222b635b",
+    "reason": "修正旧待改中的条件性留宿和床上用实物卡冲突。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/第一次一起醒来 - Notes.md",
+    "original_sha256": "4328996cd5e81433457ba4dd6af60278b31db7f9d99ee0449a5b2009c5ca7762",
+    "new_sha256": "5be73e7c96db5626db5036a571586f890afba50a7c64810b67e81c5ddbd37d71",
+    "reason": "修正场记与卡片仍写当晚见妹妹，现行177已锁23日晚。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-173 第一次一起醒来.md",
+    "original_sha256": "2ddacef3bb0004bc81ede5e7215f201a28dd6a4d3adb33eac4652e055b75df2b",
+    "new_sha256": "edc1d919b166d88bcfa06f84fdaf3b96eaede0b982807c72684e7c74b033d4eb",
+    "reason": "23日晚三人饭局锁定，避免与22日晚林硕临行饭冲突。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/临行晚饭·回来再跑一趟 - Notes.md",
+    "original_sha256": "bf86d2ea9ed60b6fb0b3ad222b5dc29d40292945bd48fc84a2f3c9bcc3ddeeb1",
+    "new_sha256": "adbb1aac6a0624f2877ab2e1b5e332b1d1f7f95050e53e920ce7f67c7f81bac3",
+    "reason": "清理条件性饭局旧案，明确22/23日期已经确定。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/三个人的晚饭 - Notes.md",
+    "original_sha256": "d43afd82c80805b940a60a01a04bca770d382ed2419e7488df5707dba10dfe22",
+    "new_sha256": "2daf6447e190cdee3eefeab87038cdab2e914e4dece48db45136fb19cf0312c3",
+    "reason": "锁定饭局及妹妹亲耳确认的事实，清除仍待采用的旧案。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/各自忙碌·抽空见面 - Notes.md",
+    "original_sha256": "f2c078a575db453528f8c07ef7ac5afef33ef98d36e220eb723ae567bfd7b039",
+    "new_sha256": "6a5281db17ad2b695793cd22549b0ec6156934a030a0aa86b5d6716c685cf844",
+    "reason": "统一已定23日三人晚饭与正文重复二人晚饭，移除已落实的旧待改。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/完整周末·一起过日子 - Notes.md",
+    "original_sha256": "8fb5eaf0ce01d447a8201c1f1891571059521c4806ee22603cca48c26545879d",
+    "new_sha256": "0467ac03a61631db348ba46228e1f971ed7e37382ea27d2264ba68e318d15165",
+    "reason": "旧待改因181已重排失效；周六正文已兑现，不另添重复事件。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/以后怎么住·商量走读 - Notes.md",
+    "original_sha256": "239fb14bc5a4a5146b9446c2b13f43f96fc07a7542289db9b6df9493ebb9e8b1",
+    "new_sha256": "e3684da1f176f3dbfda371154b5c6cfd6ffb3c37b0f7ff6aaf39c4dd8701f1d2",
+    "reason": "现行场记已有上午方案，旧正文待改仍按傍晚分别，应落实已定上午时序。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/画室邀约·第一次写生 - Notes.md",
+    "original_sha256": "c3ff5a90b6e2636848ae62138413448bb5afe5ae30454b3f7de450d4ad189693",
+    "new_sha256": "80fc1a19d80620241df9fe00ba7e60abe9d0636e4f271e4861735e47c72d0e31",
+    "reason": "把旧“前一段恋情”纠正为仍在交往，定实已排的周日下午。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/周日晚归·还给你留了一份 - Notes.md",
+    "original_sha256": "4c279fc97b026eb4ee70747b10821d799bbddba9f67854505aa5fbc5f6b53d23",
+    "new_sha256": "bde7de66492af8aefdb1062b3b9bf2109a58ef9e8c9b8865c014306ba988e5af",
+    "reason": "统一两次约饭真实原因与妹方认知；不在未定室友线造新事件。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/周二早八·旁边留着位子 - Notes.md",
+    "original_sha256": "86b068a6bd31aa73720d1314c52af73316cc709fa7ad3e916251b7a7a947a335",
+    "new_sha256": "8d1cf0334538f219d7996583094573d2bcc47a27b2ea64adc9071ceffe75e19d",
+    "reason": "锁定叶宁单方靠近而不是苏晚回应；明确电脑交付与王倩渐进积怨的分量。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/收缩行踪·不敢再留宿 - Notes.md",
+    "original_sha256": "bb2cecb0c159f23b3d2a5353b3f603a4a9c4292065c58c1b1f3081c555fda5c0",
+    "new_sha256": "3adb6fbc2fd0c4d9aab45528d1e760ab122c429a842aaf9e3321a256ddc3f4f7",
+    "reason": "修正旧场记误称林硕预警及苏晚得知查学籍；修正两次拒约原因。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/乌龙饭局·多了个姐姐 - Notes.md",
+    "original_sha256": "fbe55703b4c58e824dcc805b4d3e06ecba41ba5993e693f12166d231a3224649",
+    "new_sha256": "e8913f3192b68ec97544c033e7a9e9a17e04c047c0d06b71260963d7e855ef51",
+    "reason": "修正旧场记把妹妹赴约前仅依据哥哥否认、尚不证实安琪的状态；明确3月11日主动坦白而非崩溃穿帮。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/深夜短信·误会拆穿 - Notes.md",
+    "original_sha256": "0ffaed8d227240590fa72e9f63a06c347250fc49d553c90c5629bf3514081253",
+    "new_sha256": "fb919dcda04a6ae6f17b330534f9b27d041940afe867c2b58378a07d5f938b68",
+    "reason": "妹妹已亲见恋情；清理把调查和失恋混作因果。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-190 深夜短信·误会拆穿.md",
+    "original_sha256": "494e4e5ba141a12f892fea71644aafc0c8bf1573f175f5d0c61af001a4032e0f",
+    "new_sha256": "fe605673fe165aa8981bece3713bb3bf14441fdf895995453aef9a80a3144416",
+    "reason": "实际见过恋情优先于家庭撮合传闻"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/还笔记·他自己说的 - Notes.md",
+    "original_sha256": "91879d58950c859ac2e549c4d1d03690d6ebb5680c4052b03acdd970301a291b",
+    "new_sha256": "12242f506c65b1f1c038d55068fa50622bde5faf114f4d467d86ef90f2535b7b",
+    "reason": "明确全线三位军师角色分工及有成有败的演绎方向"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/投喂·冰淇淋 - Notes.md",
+    "original_sha256": "f0b344594cfdfaab29c97b7778d43fa8a15569ea5f7674d303b95af683f1cfd8",
+    "new_sha256": "ced5bc29bb2f882699628960ab09baee4444d33feedd33c1a406b8bdd8a129fc",
+    "reason": "清理旧澡堂误判因果，明确友谊和误读边界"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/堂哥来电·在滨海认识的 - Notes.md",
+    "original_sha256": "b7c3392918169d219b2b73a5eb9c6c38c86d07c14883b0246499377c77dbcc62",
+    "new_sha256": "2cf10d2cd90d07f838a4ab0348ed3c350204305e07de4cfe89460c23a7bd48b6",
+    "reason": "正文一机双号与“两部手机”表述有冲突"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/兄妹探访·你是不是有事瞒我 - Notes.md",
+    "original_sha256": "450143bdcfc595cc067f94ba02c2117de7cca48bcf18b7adae24f3ece410f91f",
+    "new_sha256": "9d8156cd954b7d11bf3faeb1ef621606957d7fe97a110e7316bf1ad97c441cef",
+    "reason": "修复真实恋情依据、卡片后续使用因果"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-198 兄妹探访·你是不是有事瞒我.md",
+    "original_sha256": "f860840fa4a562adff716e9fd23b0b8068af32baae12fe77183374ce273e559c",
+    "new_sha256": "a75750262c678927c01323c249dec70a1c9993381855be4ece86d6f716344c06",
+    "reason": "苏然已见恋情，不再试探哥哥是否相亲"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/兄妹谈心·真相坦白 - Notes.md",
+    "original_sha256": "bf46e06f8345186243afb078543a0f49f5f4650da651efe37f0b5e4249cb90ff",
+    "new_sha256": "d19b5e79d30784e69abe9068d2a179f15cc923624a8d5fa7613d355f00c137cd",
+    "reason": "锁定主动坦白、知情边界及未消耗卡"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/朝南房间·当面验证 - Notes.md",
+    "original_sha256": "ba28f675dbd2b6224025b62d780f0f8146d2a1046c8337f6be15f88ae789d197",
+    "new_sha256": "1eb5806a535dcaab7dba792d744c86b3a6e708ca8e38a1bbaccd8e5102353615",
+    "reason": "205旧未挂电话因果、被迫承认语义、旧姐妹共身术语全部清理"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/早饭还热着 - Notes.md",
+    "original_sha256": "a1a34ba549d6fcb4480f5afc423fdff15af3e6276c7d23cfb607da157c2f8690",
+    "new_sha256": "3a2e9754139f651d115ac3db2fbc11c12d9534a204cb4076aade37710a596980",
+    "reason": "去除旧电话验证的回顾，守住妹妹实际知情"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/又到周五·还没下班吧 - Notes.md",
+    "original_sha256": "13f2b518360ef102b7eb058c3f32408af6fd27113f1d0e2475eadc0cfced2db9",
+    "new_sha256": "8cf643aa0032b0b7a2707091a80ccca4a123a2da24e7671fc28eefec293bbeb4",
+    "reason": "消除212提前确认苏然接纳的时间矛盾"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/你还有什么本事 - Notes.md",
+    "original_sha256": "a2a6c1b96488472357e3ea1977a8f7f856f40fdb7092667da801c3f869ea9668",
+    "new_sha256": "f7060f578e5b4b7a168087f54ffea2c8defad2339c04f359bb4f716f42a2b531",
+    "reason": "去除旧掉马回顾并更新知情边界"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/不是你的错·她没有这样想 - Notes.md",
+    "original_sha256": "91b2a826aba020a606f23245a257b77aeb0b5e3e07ddfa6af45caefafd5e8325",
+    "new_sha256": "ef0cd44100f78830717420536475adb0cb4fb1e0b2953685b955425de65649c8",
+    "reason": "把一次迁怒收敛为积怨起点，保留后续友情与未决压力"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-217 不是你的错·她没有这样想.md",
+    "original_sha256": "84fa37ac83bb0fbf5b9f63ff43144161177630ebace95ceccbf7ea9c7426518d",
+    "new_sha256": "8da1d83e0cdeec61c42fdf49b91dfb2a6d058edcbeeadeadcb01697b16246c16",
+    "reason": "由单次直接黑化改为渐进积怨"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/后街晚饭·下回我来做 - Notes.md",
+    "original_sha256": "d89009cf723c7d74304fc20bfa0c8f31c6cad07b9b0f1017d41b855817dcdbb1",
+    "new_sha256": "84a09f9bbf701613dde45280b3884042af681096cbea5d5968e13c58c38c9822",
+    "reason": "正文为空，补待首写登记并锁定现实共同生活体验"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/楼下等人·一起去吃饭 - Notes.md",
+    "original_sha256": "1d0e1e3a33c471cb6f85490c0f7e1c316a636f627179f76022865126391545d6",
+    "new_sha256": "e4b82ab3d9a811627e4d8195c8aec779b366be1d61a96f463dc532d28be20666",
+    "reason": "正文为空，补待首写及两条关系的真实落差"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/四月初·以后再追我一次 - Notes.md",
+    "original_sha256": "45f96d8f6ea656510732ea1d8e73feab5b0edf24231107f94b80ed3d12255d41",
+    "new_sha256": "59cc58e2752714679cf69d8d842fd6b5e449d224031e7bf445f73785f2785ad4",
+    "reason": "补主角诚实面对坦白可能、主动不愿长期重排生活的分手动因"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/真有这个人·兄妹商量旧证 - Notes.md",
+    "original_sha256": "0a398cb350dc346846302cbba279c84b353b31507dca9e607fbb9d07cbc4a354",
+    "new_sha256": "131c9185fcc6feb1ff29826179b32ecf8f8129b786190b76a9b8828bae1b14c2",
+    "reason": "纠正旧“姐妹共身”及失踪者必为另一人的叙述断言；补223锁定的周一告知承接"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-225 真有这个人·兄妹商量旧证.md",
+    "original_sha256": "e9ddf4ae4131e8a02501cd5b621d6f1d24c4a93fcd4bd25541eb92b6ba6de513",
+    "new_sha256": "3a2d854a764ccbb7d3a559735b518fb7802fddc3e59f1c0e487e6dd4c25fede3",
+    "reason": "不将真实记忆错误归为另一个人"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/室友约会·网吧一战成名 - Notes.md",
+    "original_sha256": "57a12a2a8d7a3c7bb5d11fbc7fe606eb60240d209508199d92ce0074906347bd",
+    "new_sha256": "6c8f0f0b3063406159a265f0e81341509e1f38618d4acc453350b718b3b1d02b",
+    "reason": "落实军师参与真实效果并避免擅定谁帮倒忙"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/校园远望·被察觉的痛楚 - Notes.md",
+    "original_sha256": "6a5de9c3ed1f85013690df200053769e5e8ee2b4714816be3ff91c499178b8f9",
+    "new_sha256": "4255508c42d3d9dd06ec6a979bbfd9a23de4c09a18679f65fa8a8a971022ef2f",
+    "reason": "正文为空，补待首写及4/11目击误会依据"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/湖边读书·晒一会儿太阳 - Notes.md",
+    "original_sha256": "64d1243da1463a55e3fdd17bcee8ccad286e6962ff55390263dc46bd54610ee3",
+    "new_sha256": "d255ebafdce3c03afad480ac4c06e08993ab66fe06c9c774d9d1265b88391061",
+    "reason": "明确军师的正反效果与顾盼成长方向，保持该场已有和好事实"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/宿舍电影夜·银幕上的林北川 - Notes.md",
+    "original_sha256": "de518294e3c983f8793207d38079ad2176d9cd67c206ee520b326a65d9532c38",
+    "new_sha256": "bb4acea88e5af806b14034180640e7d1a2ecc0a41325bd8b90b0d8e3a68fde1b",
+    "reason": "把摄影前的邀约与实际取消置于4/14—4/18；只保留未写成的待改。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/程辉路过·不谈钱的饭 - Notes.md",
+    "original_sha256": "bde02eb7a217c890268c0d2a34023ee6d5ff80c393eada1ec9cf96e9f007abea",
+    "new_sha256": "85d76d6bfc55b71865ba3c81ed68f537ae19457563fab7f04da47c3878d92030",
+    "reason": "旧友复见并非被迫推迟工作；锚定暑期找短工的主动意愿，核准现稿已经完成和仍缺的部分。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-234 程辉路过·不谈钱的饭.md",
+    "original_sha256": "5643bec38a282011524647c446d2843e760ef7012041769fcc5a74fdd20f738b",
+    "new_sha256": "d0939eae488a6171dd2cc54ef3e87c0e33c7ffb0a11c8850791165f275cdc9bd",
+    "reason": "旧友复见并非被迫推迟工作；锚定暑期找短工的主动意愿，核准现稿已经完成和仍缺的部分。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/香艳的澡堂 - Notes.md",
+    "original_sha256": "315f3efe9264ffae4adfe30816f45db6f09a14e035f2c5504dc20bb20ac08221",
+    "new_sha256": "48102c14d5c2bab684bb7a2582f24d3051383691501b7ae24f30e5ab267e6789",
+    "reason": "剔除旧稿以妹妹问话或猜林硕引发越界的因果，分清4/11误读、4/17明确叫停及4/18失约。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/她来道歉·一步不退 - Notes.md",
+    "original_sha256": "9837ce35c646dae45bade54afa54a66a91eba13cf94de1027969865bed0949e7",
+    "new_sha256": "4ef1c2b01aec390c7980c3baff6823a0d8ef662582d9e20cb9053c5b7b4d12c8",
+    "reason": "将道歉的责任与恋爱请求分开；旧稿把前次越界称为周六，且缺次日晨间恢复往来。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-238 她来道歉·一步不退.md",
+    "original_sha256": "02d3c69383a0173bf781b2d68e6b265c5b1ff00c0f30df109a22bf681302f360",
+    "new_sha256": "a7ecdc9e248ea9e45342c9b9363f5b4dd0106e862fd2fee18c5067e897e68a1d",
+    "reason": "将道歉的责任与恋爱请求分开；旧稿把前次越界称为周六，且缺次日晨间恢复往来。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/仿赛与驾驶证奖励 - Notes.md",
+    "original_sha256": "2d52545f912e879e42a01e9c924e81b486e50725a884fc9e4e1fd6cbe38414c1",
+    "new_sha256": "ec7fa52729a0aa002514e6d07bf4dcb67b500f218c3469bb465a27cdfed82112",
+    "reason": "知系统实物交付不等于知实际出资人；保留领车、驾照、妹妹和不知情室友的边界。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/林北川·一笔大额流出 - Notes.md",
+    "original_sha256": "d7a500706ae58bc316eb49cab240656c98002ccc3a8926f77c6f18dd351a9430",
+    "new_sha256": "a3cc67c2094f355c3f26063dfd096fa246aa152fe6be6fd0af589a9a14d7abf2",
+    "reason": "只写账面所见，不先设定找到了谁；纠正与242的接场。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-241 林北川·一笔大额流出.md",
+    "original_sha256": "46014545babe7a51e465169b8e8990acb1159250b232017ddbaa15da11ca1027",
+    "new_sha256": "f7a8697182fe9b941cd0f3f394c63f03bc8876e2c52e9c7babc9bfd6b62361db",
+    "reason": "只写账面所见，不先设定找到了谁；纠正与242的接场。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/说清楚·我知道 - Notes.md",
+    "original_sha256": "19e12f681d5ed249a2761dd89afcebba4a96134518967ca08395a08e73e4771e",
+    "new_sha256": "f79859ba07f8f9b0bd253c14f839a5a92cd3188b198981cbbb870f4fd621ec05",
+    "reason": "修正旧稿把封卡试验记成昨晚、忽略自己刚分手；保留4/25需要时间及对方接受。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/联展选片·留一张给我 - Notes.md",
+    "original_sha256": "d266791d4417b9d77f2da0de9cb8ed806e69db344228e2e0345df859b9104012",
+    "new_sha256": "02f6ae6015d67dbedb05268c649fe36c83456490997c9308808486d6565151cf",
+    "reason": "署名与留旧照是两项不同的主动权；纠正4/27周四被写成摄影公选课后。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/五一骑车·自己的车 - Notes.md",
+    "original_sha256": "6b48f79127a6140d22215f417ae98987d89c3aa9e00ba7ffb21f8d8aad5b7810",
+    "new_sha256": "ba1136fce66db682d9aa1b3ce7d660c5ba74a4a55917e16817d2255cd9bb8fad",
+    "reason": "为后续留存三人同行影像提供正常友情来源；不提前写成追求、偷拍或查案。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-245 五一骑车·自己的车.md",
+    "original_sha256": "944c059a9c4fe8357815df67461f96631a78d91fae5dbdfc9772032ae072f381",
+    "new_sha256": "6e09fa14acec48541ce70097b32465d30290b3006c086b68546266c960c3927d",
+    "reason": "为后续留存三人同行影像提供正常友情来源；不提前写成追求、偷拍或查案。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/五一假期·一起出去玩 - Notes.md",
+    "original_sha256": "a4b5980932e9b343ee1cced98859f4f330e51a98eaa1ac88754fea28d6192d94",
+    "new_sha256": "4ff303c049b68e198fa7ec492bdf64e9a500dcddd75b5f0734b2bb993669b756",
+    "reason": "明确前因为主动坦白而非意外暴露；维持五张相册素材的来源，不把礼物提前说破。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/确认交往·主动回应 - Notes.md",
+    "original_sha256": "06ecdc21684d6752c4ca7cab63d2ca4dd9662b0087f6fb86b8dceb544cd90f5c",
+    "new_sha256": "93a748cb8e95d635e84cc40edb97e668847b3406c5515add02a531d0c797f468",
+    "reason": "5/7属五一假期；去掉摄影课后、借四月网吧/电影证明道歉后信任、把4/16宿舍叫前两天的旧时序。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-248 确认交往·主动回应.md",
+    "original_sha256": "78441b5d904c15e8c8b6a8e14a779a748138217e07465841115d9cc304b6288b",
+    "new_sha256": "c16b595ed40451f193c93a84cd1d2b6b9a7b5e02eafd3cf283f19dc5ce6b7725",
+    "reason": "5/7属五一假期；去掉摄影课后、借四月网吧/电影证明道歉后信任、把4/16宿舍叫前两天的旧时序。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/江边兜风·再绕一圈 - Notes.md",
+    "original_sha256": "fdcd6e4fba36c0258576204b5ba8f5b63d8c62fc2a142161d96c79b9582e8889",
+    "new_sha256": "db1d16d517ec0751c8f5fdeaed747ba9a3d670b0121ae9492201a49c0d5facb8",
+    "reason": "5/10周三且仿赛车已于4/22交付，不是刚领三天；两人已是恋人。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/炙热依恋·无法给出的承诺 - Notes.md",
+    "original_sha256": "7c9273d8f1e3dc1559e98220e0049ffb1bff3c06a474897e147e8bc85361f0ef",
+    "new_sha256": "065245b9b3d75ec037edfc1c8ba1fc4a02b909b80b3ea9f75e84892f1799dade",
+    "reason": "窗边生活的向往有双向基础，不能把承诺迟疑直接解释成对方没有独立生活；5/15前苏然只有观察与猜测。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-252 炙热依恋·无法给出的承诺.md",
+    "original_sha256": "242763a79eddc1b6d0538b2f8363472f270f33f917cd7b9e077783f4d3081fb4",
+    "new_sha256": "99424e948d4175d23248ac8b1b9289163565bdd6b1511a21ead7b1ec766a0664",
+    "reason": "窗边生活的向往有双向基础，不能把承诺迟疑直接解释成对方没有独立生活；5/15前苏然只有观察与猜测。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/生日未提·床上的礼物 - Notes.md",
+    "original_sha256": "3eb57da5ee694fa2736840d164f683e813e5e86daefd6fca2108da650b3baf13",
+    "new_sha256": "d322f70f3d7347bb69427988d54f6a3d0d30a1d0953f7f9806d2dd27c433c75b",
+    "reason": "使以前的兼职委屈和羡慕林硕的关心在礼物场累积，保持室友善意及主角观察边界。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/许默二十五·同一天两个生日 - Notes.md",
+    "original_sha256": "e634b481bd943e27f954b4583d84eb828988521d011d6626967a0aaa5919e9d4",
+    "new_sha256": "17c8e2830ed734a460858c1595b8ea41acace234b54824c044b9df5cbc012ab5",
+    "reason": "5/7已交往；5/15哥哥亲口确认，主动保密；补安琪生日余波但不加联系，不挤占两家庆生。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-254 许默二十五·同一天两个生日.md",
+    "original_sha256": "cb4906efe3e787b0528099e4a63232cffcae8f1cb6ea21bb7e5f5fee4d1eedf5",
+    "new_sha256": "f83321ee0bdeea637f19831ba3381909b09bc27bf56eb1559386bf3ff9c1039d",
+    "reason": "5/7已交往；5/15哥哥亲口确认，主动保密；补安琪生日余波但不加联系，不挤占两家庆生。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/迟到的生日·换我拍你 - Notes.md",
+    "original_sha256": "9eae85d1a4202dd73238d2e586d9b4d80190d1933d484de7fa20245173cb7bed",
+    "new_sha256": "c98b717b491fc6dd1b7a347e4d46af858cf4f2590e43aa58c99196083a635546",
+    "reason": "5/17已是恋人，取消未交往分支；不把寒假留饭倒证当时已动恋情，补生日小像与长幅肖像分开。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/街角踩点·坐满了几桌 - Notes.md",
+    "original_sha256": "1c0d2a1e1f4cbc715eac4359b0a3eeb202bf01643015750b3ca14132c1372ce1",
+    "new_sha256": "cd7497de11006ab3d66b30781f988d41b49d0105fed42d6d8b80e92abd0eb9c4",
+    "reason": "咖啡馆不是只为交课设：孟夏要自己验证，苏晚共同做，不调用家人资源。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-259 街角踩点·坐满了几桌.md",
+    "original_sha256": "f4210493b1585322fd985cfefc41f28b81d28083263f8d79776b1a64ad97bb7c",
+    "new_sha256": "253b6ecba9d3f719c3d9066fd18b414f67546ce20bc31121514f48e484e24c56",
+    "reason": "咖啡馆不是只为交课设：孟夏要自己验证，苏晚共同做，不调用家人资源。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/专业讲座·想试着做出来 - Notes.md",
+    "original_sha256": "083081a5fa8a24566c32b5281fb139d9a113f0672fee2d47d3fba893db61fe70",
+    "new_sha256": "23927afe8e4f7b6092cc8a562409392e9830f9cfd169084b56d98286be4e1d31",
+    "reason": "讲座解决的是两人实地测算的具体疑问；由孟夏牵头定返工，不把家人或讲师当现成答案。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/课程展示·经营方案 - Notes.md",
+    "original_sha256": "30c75f5414821152991583156629ec7d57c9bf0f21f95bc292f028cb23a3583a",
+    "new_sha256": "9f2bbe7df8c1bd32da5e40f94fdb053c9519d9a653d6c3410fd4144cbe5ce74a",
+    "reason": "将展示落实为孟夏与苏晚不靠家里打磨出的可用方案，老师认可不等于开店；叶宁是女友，不是仅仅朋友。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-264 课程展示·经营方案.md",
+    "original_sha256": "3c19488dcd2f90c366c8e70ef451602540665c37b48f93a9b020dc92b833d4c7",
+    "new_sha256": "2f70e82bb75ccefa85591c4ce51bbfda491eed9eb554d1ba2e2cc9c9fff34108",
+    "reason": "将展示落实为孟夏与苏晚不靠家里打磨出的可用方案，老师认可不等于开店；叶宁是女友，不是仅仅朋友。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/画室里的躺椅 - Notes.md",
+    "original_sha256": "5f24852c1e7ce01cdf1e2de5f2618cf6fc3b69facd02cbe16229cf21d45cad92",
+    "new_sha256": "375326d933750ad8be5600a6fe00190f51705914d61b43455e3465676cc15a27",
+    "reason": "6/13交书面报告时留下两人能使用的经营方案；画室的日常和长幅肖像仍是本场重点。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/她愿意说的那些事 - Notes.md",
+    "original_sha256": "b9c644192f9dc61dcd07d2228dfb1aab1715f42c53c9b8555513105fdc163a5f",
+    "new_sha256": "7ae3c693fdd6037d96b4be4fad38b4bdf35802ffea764e73f55b7b745715a274",
+    "reason": "把苏家童年的空白与确实记得许家的经历分开；识别正文点错了摄影过程及许家亲属。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-266 她愿意说的那些事.md",
+    "original_sha256": "003fe11d5b59e5b42883ccd593610c17676e781f8faf8c43e20de0ba27e2918d",
+    "new_sha256": "dd95f9cea52e7ec377f3947d141800697286958ce1fbab3b119ad1b8e5ce95ca",
+    "reason": "把苏家童年的空白与确实记得许家的经历分开；识别正文点错了摄影过程及许家亲属。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/学年完成·公司卡 - Notes.md",
+    "original_sha256": "21d53de276abba8fed7540dae1af44c0884b2a74ceeea937277f98d1be85284e",
+    "new_sha256": "3676057205fda11fadbbe2e3fbba73d77fb869301b742fdc01fad6bc79e31f3b",
+    "reason": "辨别已在正文落地的求职电子材料与使用公司卡，清除虚假返工，保持暑假无到账。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/暑假留沪·送妹后归屋 - Notes.md",
+    "original_sha256": "23a195e2f7424b3638cf4cae904f76d418436f77cb27b2f5b67608876c12c618",
+    "new_sha256": "6d22311ed3d572bf5549ed8fd218f5b00651ab4bcee70f250f5d0e4b75ed685e",
+    "reason": "正文已写明家中通话、工作、女友、双号与公司卡，撤去已落实待改。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/明天再走吧 - Notes.md",
+    "original_sha256": "8bc15ff0b3e09b575923280d0f394e27c0a830673ed5944e01cfdc530b5b2e80",
+    "new_sha256": "af9a5ea86d86093c3212bc763e7705e1fa4dd176ea636e320582f6810d960e16",
+    "reason": "第一次两人江边兜风实际是5/10非4月；7/10—11留人与下一场盼走构成反差。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/这次却盼她早些走 - Notes.md",
+    "original_sha256": "7b601327834b22a51cb436266274f6c6efdd52a93ea497f8c02d76436c82fa8d",
+    "new_sha256": "c0deec2b6869fce060ef185387c605c94afe2564053aeb8ce4f721b33b496d0e",
+    "reason": "主动不坦白的理由与柜门、电话同场呈现；答应看房不是签下合租；不耗变声卡、金卡无说明。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/山南来电·你自己跟她说 - Notes.md",
+    "original_sha256": "1f7f16a6df1645f46bd4bf8476769792f5e44c6215edeb0d09597c7911d68706",
+    "new_sha256": "d0255e1bb456d8eec8cc35f54e2b6dbaf0d84c374e250cd5d830534165a36ded",
+    "reason": "场记错引250为双号通话约定；本场正文为空，准确登记首次落笔必须承接的分工。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/暑假留守·照片收到了 - Notes.md",
+    "original_sha256": "6b55d60ffc9e00f8adbaaa377e6da2506cd3eed987004dc5a0fb37922bd04ff7",
+    "new_sha256": "8e0b510f6a8d53052de235afcf715e7533842bcee2d954f2e850d84db91e403c",
+    "reason": "房租电话、妹妹实际掩护、学校取信均已写入；仅保留回寄影像与260场指定素材的真实差异。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/九月份还能来吗 - Notes.md",
+    "original_sha256": "cce6cb4029caf7182af91643722185ebd5baaa6cdd622e818180cf0fee40ba1b",
+    "new_sha256": "aed82613dc38b1a2ab2497b48ed3fb8b54025fd38d69a84b72186a0f8bda5c4e",
+    "reason": "暑假正式工作可得，想起与安琪也能这样生活仍决定不要；不是工作排死了才被迫拒绝。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-275 九月份还能来吗.md",
+    "original_sha256": "32842dd46ab24c375520ceed8a0bfad230253cab9826de2c27ca5c6549deac7b",
+    "new_sha256": "c2d3f22e46eb1f3f5ef7a172aff3be5b13f9d52390fea56460aaf2ec415b70a0",
+    "reason": "暑假正式工作可得，想起与安琪也能这样生活仍决定不要；不是工作排死了才被迫拒绝。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/Scenes/Act 3/03-276 账户安静·取景地定在沪州大学.md",
+    "original_sha256": "ab3bf4cea8db180ff261d9eb42986a6fc33d36ba3261673777562b8c6243a029",
+    "new_sha256": "1167deb5ac2f993284fe97da93e78fb79cdf2289085448728efdb0921fe506cb",
+    "reason": "本卷写到决定赴沪取景寻线，不预写搬迁完成或提前认人。"
+  },
+  {
+    "path": "StoryLine/逆世书/今生/SceneNotes/军训前夜·屋里的东西 - Notes.md",
+    "original_sha256": "8a90447f656bb28e638e650d6489b9e6e50b3f3e21e9eddb71aafdb44d22f913",
+    "new_sha256": "92c9cf6175bc2915f2854800a27f59eb011663b264bfd8fe37c5c1aab30be404",
+    "reason": "275约定到站接；旧文到学校接、没有经过招租房，区分已兑现接人与未兑现看房。"
+  }
+]
