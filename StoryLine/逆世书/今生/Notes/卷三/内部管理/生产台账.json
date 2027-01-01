@@ -1010,12 +1010,13 @@
       "run_id": "V2-03-20270101-03-LIST",
       "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/03/卷三 新场景清单 V1.0.md",
       "version": "V1.0",
-      "commit": null,
+      "commit": "4e22450c05f5c88247e41541386cba94642bdace",
       "effect": "待核对",
       "depends_on": [
         "V2-03-02-V1.1"
       ],
-      "current": true
+      "current": true,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/03/卷三 新场景清单 V1.0.md"
     }
   ],
   "facts": [],
