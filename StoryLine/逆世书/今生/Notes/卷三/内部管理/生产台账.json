@@ -1026,12 +1026,13 @@
       "run_id": "V2-03-20270101-02-J3",
       "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/已替代/卷三 故事线总纲 V1.2.md",
       "version": "V1.2",
-      "commit": null,
+      "commit": "0968c65fd4578ca09117b47025e1ab132da35e6e",
       "effect": "已被替代",
       "depends_on": [
         "V2-03-01-V1"
       ],
-      "current": false
+      "current": false,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/已替代/卷三 故事线总纲 V1.2.md"
     },
     {
       "id": "V2-03-02-V1.3",
@@ -1041,12 +1042,13 @@
       "run_id": "V2-03-20270101-02-J3",
       "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.3（待确认）.md",
       "version": "V1.3",
-      "commit": null,
+      "commit": "0968c65fd4578ca09117b47025e1ab132da35e6e",
       "effect": "待核对",
       "depends_on": [
         "V2-03-01-V1"
       ],
-      "current": true
+      "current": true,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.3（待确认）.md"
     }
   ],
   "facts": [],
