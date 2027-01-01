@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "production_state": "正式生产（02完成，03清单待派）",
+  "production_state": "正式生产（01、02完成；03清单运行中）",
   "scenes": [
     {
       "id": "S-40b31e4f6a2d",
@@ -1053,7 +1053,7 @@
       "role": "03",
       "rule": "C3",
       "title": "卷三第一步：新场景清单",
-      "status": "待派",
+      "status": "正在生产",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1064,8 +1064,10 @@
       ],
       "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/03/03 第一步清单派发包.md",
       "packet_base": "4d69a49f",
-      "rounds": 0,
-      "returns": 0
+      "rounds": 2,
+      "returns": 0,
+      "agent": "formal_vol3_03_list",
+      "technical_retry": "首轮读取隔离包控制台中文编码失败，未产出；第二轮仅重读同一文件。非内容退回"
     }
   ],
   "issues": [
