@@ -962,13 +962,14 @@
       "role": "01",
       "slot": "V2-03-01",
       "run_id": "V2-03-20270101-01",
-      "path": "StoryLine/逆世书/今生/Notes/档案/卷三 卷级创作任务书.md",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270102-REWORK/01 卷级创作任务书 V1.0（已替代）.md",
       "version": "V1.0",
       "commit": "c7c5b70690855a0a7563f079d60e32f68f7b4505",
-      "effect": "有效",
+      "effect": "已被替代",
       "depends_on": [],
-      "current": true,
-      "delivered_path": "StoryLine/逆世书/今生/Notes/档案/卷三 卷级创作任务书.md"
+      "current": false,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/档案/卷三 卷级创作任务书.md",
+      "archive_reason": "作者2027-01-02重构，锁定身份及恋情、知情前提变化。"
     },
     {
       "id": "V2-03-02-V1",
@@ -1062,12 +1063,13 @@
       "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 现有剧情评估（102场）.md",
       "version": "V1.0",
       "commit": "c6b5f8710dae6099629681a48d9de9cfc4d06a37",
-      "effect": "待核对",
+      "effect": "已被替代",
       "depends_on": [
         "V2-03-01-V1"
       ],
-      "current": true,
-      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 现有剧情评估（102场）.md"
+      "current": false,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 现有剧情评估（102场）.md",
+      "archive_reason": "102场评估已过时，保留历史参考，非132场验收。"
     },
     {
       "id": "V2-03-02-EXISTING-OUTLINE-V1.4",
@@ -1078,12 +1080,41 @@
       "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.4（既有剧情重构·待确认）.md",
       "version": "V1.4",
       "commit": "c6b5f8710dae6099629681a48d9de9cfc4d06a37",
+      "effect": "已被替代",
+      "depends_on": [
+        "V2-03-01-V1"
+      ],
+      "current": false,
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.4（既有剧情重构·待确认）.md",
+      "archive_reason": "作者已改为V1.5；V1.4仅Git历史基准，非当前创作。"
+    },
+    {
+      "id": "V2-03-02-AUTHOR-V1.5",
+      "scope": "V2",
+      "role": "02",
+      "slot": "V2-03-02-EXISTING-OUTLINE",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.5（既有剧情重构·待确认）.md",
+      "version": "V1.5",
+      "commit": "f6f7049f",
+      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.5（既有剧情重构·待确认）.md",
       "effect": "待核对",
       "depends_on": [
         "V2-03-01-V1"
       ],
-      "current": true,
-      "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.4（既有剧情重构·待确认）.md"
+      "current": true
+    },
+    {
+      "id": "V2-03-01-REWORK-V1.1",
+      "scope": "V2",
+      "role": "01",
+      "slot": "V2-03-01",
+      "run_id": "V2-03-20270102-REWORK-01",
+      "path": "StoryLine/逆世书/今生/Notes/档案/卷三 卷级创作任务书.md",
+      "version": "V1.1",
+      "commit": null,
+      "effect": "有效",
+      "depends_on": [],
+      "current": true
     }
   ],
   "facts": [],
@@ -1094,7 +1125,7 @@
       "role": "01",
       "rule": "D2",
       "title": "卷三全卷级任务书",
-      "status": "已放行",
+      "status": "取消",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1106,7 +1137,7 @@
       "rounds": 1,
       "returns": 0,
       "agent": "formal_vol3_01",
-      "alignment": "A档无硬冲突；任务书原文已入档，《本一·分卷主轴》已实际新增准确链接，现有规则与锁定事实一致。待绑定交付提交后派02。"
+      "alignment": "A档无硬冲突；任务书原文已入档，《本一·分卷主轴》已实际新增准确链接，现有规则与锁定事实一致。待绑定交付提交后派02。；作者重构身份、感情及主动知情，原任务书已不适用，局部返工。"
     },
     {
       "id": "V2-03-20270101-02",
@@ -1181,7 +1212,7 @@
       "role": "02",
       "rule": "J3",
       "title": "既有剧情重构专项（非初创隔离）",
-      "status": "已交付，待作者对齐",
+      "status": "取消",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1195,7 +1226,27 @@
       "rounds": 1,
       "returns": 0,
       "agent": "vol3_02_existing_story",
-      "alignment": "实际独立核对ca9bae6d的102场与对应102场记；交件核至2901da00场景基线不变。两份原件字节核验，逐场102/102标题一致；保留61、调整15、压缩17、并入8、撤独场1。未读旧总纲；候选未放行。"
+      "alignment": "实际独立核对ca9bae6d的102场与对应102场记；交件核至2901da00场景基线不变。两份原件字节核验，逐场102/102标题一致；保留61、调整15、压缩17、并入8、撤独场1。未读旧总纲；候选未放行。；作者自行重构至V1.5并将场景扩至132，旧102场成果仅供历史。"
+    },
+    {
+      "id": "V2-03-20270102-REWORK-01",
+      "scope": "V2",
+      "role": "01",
+      "rule": "D2",
+      "title": "卷三已重构：01任务书局部返工",
+      "status": "已放行",
+      "scene_ids": [],
+      "model": "gpt-6.2-astra",
+      "reasoning": "ultra",
+      "rule_path": "StoryLine/逆世书/今生/Notes/卷三/Agents/01 总编剧.md",
+      "rule_commit": "f6f7049f",
+      "input_refs": [],
+      "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270102-REWORK/00 返工指派及验收.md",
+      "packet_base": "f6f7049f",
+      "rounds": 1,
+      "returns": 0,
+      "agent": "vol3_rework_01",
+      "alignment": "Astra原稿核验通过，保留卷主题和无冲突事实，修正身份、安琪先、主动告知、5/7恋情及卷四承接；00原样写入正式档案。"
     }
   ],
   "issues": [
@@ -1260,6 +1311,21 @@
       "source": "00 A档核对；J3派发包未明确林北川独立资金追踪的既定边界",
       "fix": "00补锁定事实，责成02仅修正两处保留其他原文",
       "verification": "Git diff核对V1.2→V1.3仅指定两处，独立资金追查明确，丝巾原受赠人不改。"
+    },
+    {
+      "id": "V2-03-I-004",
+      "scope": "V2",
+      "role": "01",
+      "category": "作者重构导致上游失效",
+      "title": "本一身份、恋情及苏然知情方式改变，旧01与02遗留旧结论，现132场需增量核对",
+      "affected": [
+        "V2-03-01-V1",
+        "V2-03-02-AUTHOR-V1.5"
+      ],
+      "source": "作者2027-01-02 00:04重构及00:07批准返工方案",
+      "status": "返修中",
+      "fix": "01局部→02总纲收口→03逐场差异，保护正文状态",
+      "verification": "待实际结果及字段核对"
     }
   ],
   "decisions": [],
