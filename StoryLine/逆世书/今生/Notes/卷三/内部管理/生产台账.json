@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "production_state": "正式生产（01完成，02运行中）",
+  "production_state": "正式生产（02完成，03清单待派）",
   "scenes": [
     {
       "id": "S-40b31e4f6a2d",
@@ -969,6 +969,36 @@
       "depends_on": [],
       "current": true,
       "delivered_path": "StoryLine/逆世书/今生/Notes/档案/卷三 卷级创作任务书.md"
+    },
+    {
+      "id": "V2-03-02-V1",
+      "scope": "V2",
+      "role": "02",
+      "slot": "V2-03-02",
+      "run_id": "V2-03-20270101-02",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/已替代/卷三 故事线总纲 V1.0.md",
+      "version": "V1.0",
+      "commit": null,
+      "effect": "已被替代",
+      "depends_on": [
+        "V2-03-01-V1"
+      ],
+      "current": false
+    },
+    {
+      "id": "V2-03-02-V1.1",
+      "scope": "V2",
+      "role": "02",
+      "slot": "V2-03-02",
+      "run_id": "V2-03-20270101-02",
+      "path": "StoryLine/逆世书/今生/Notes/档案/卷三 故事线总纲.md",
+      "version": "V1.1",
+      "commit": null,
+      "effect": "有效",
+      "depends_on": [
+        "V2-03-01-V1"
+      ],
+      "current": true
     }
   ],
   "facts": [],
@@ -999,7 +1029,7 @@
       "role": "02",
       "rule": "J2",
       "title": "卷三故事线总纲",
-      "status": "正在生产",
+      "status": "已放行",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1010,9 +1040,10 @@
       ],
       "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/02 派发包.md",
       "packet_base": "c7c5b70690855a0a7563f079d60e32f68f7b4505",
-      "rounds": 1,
-      "returns": 0,
-      "agent": "formal_vol3_02"
+      "rounds": 2,
+      "returns": 1,
+      "agent": "formal_vol3_02",
+      "alignment": "A档发现两处知情越界（王倩、林北川与苏家调查）；退02一次、V1.1局部修正通过。有效总纲原样入档，分卷主轴引用确认，未更改旧场安排。"
     }
   ],
   "issues": [
@@ -1034,6 +1065,20 @@
       "source": "26c498ae 和历史交接记录；本轮仅登记，不重启生产",
       "fix": "",
       "verification": "需责任岗局部修正并核对依赖；现有旧稿不是定稿。"
+    },
+    {
+      "id": "V2-03-I-001",
+      "scope": "V2",
+      "role": "02",
+      "category": "知情边界",
+      "title": "02 V1.0 王倩知悉私下兄妹关系；林北川与苏家证件调查混线",
+      "source": "00 A档回读02 V1.0 二、四、七节",
+      "affected": [
+        "V2-03-02-V1"
+      ],
+      "status": "已关闭",
+      "fix": "02 V1.1改为王倩只见朋友帮忙表象，林北川独立资金追踪、无苏家证件/双身份知情",
+      "verification": "实际返回完整V1.1，核对两处已修，其他原样。"
     }
   ],
   "decisions": [],
