@@ -1017,6 +1017,36 @@
       ],
       "current": true,
       "delivered_path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/03/卷三 新场景清单 V1.0.md"
+    },
+    {
+      "id": "V2-03-02-V1.2",
+      "scope": "V2",
+      "role": "02",
+      "slot": "V2-03-02-J3",
+      "run_id": "V2-03-20270101-02-J3",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/已替代/卷三 故事线总纲 V1.2.md",
+      "version": "V1.2",
+      "commit": null,
+      "effect": "已被替代",
+      "depends_on": [
+        "V2-03-01-V1"
+      ],
+      "current": false
+    },
+    {
+      "id": "V2-03-02-V1.3",
+      "scope": "V2",
+      "role": "02",
+      "slot": "V2-03-02-J3",
+      "run_id": "V2-03-20270101-02-J3",
+      "path": "StoryLine/逆世书/今生/Notes/卷三/创作成果/卷三 故事线总纲 V1.3（待确认）.md",
+      "version": "V1.3",
+      "commit": null,
+      "effect": "待核对",
+      "depends_on": [
+        "V2-03-01-V1"
+      ],
+      "current": true
     }
   ],
   "facts": [],
@@ -1092,7 +1122,7 @@
       "role": "02",
       "rule": "J3",
       "title": "卷三故事线总纲重新设计",
-      "status": "正在生产",
+      "status": "已交付，待作者对齐",
       "scene_ids": [],
       "model": "gpt-6.2-astra",
       "reasoning": "ultra",
@@ -1103,9 +1133,9 @@
       ],
       "packet": "StoryLine/逆世书/今生/Notes/卷三/过程文件（归档）/正式生产/V2-03-20270101/02/02 J3 重构派发包.md",
       "packet_base": "5bc920272434b219fede782a506c0ba9d7ebf603",
-      "rounds": 1,
-      "returns": 0,
-      "alignment": "J3独立重构，仅用锁定任务书及隔离资料。等待作者对齐；不交03。",
+      "rounds": 2,
+      "returns": 1,
+      "alignment": "V1.2原稿归档；V1.3仅改苏家／林北川独立线与丝巾承接，00核验差异无额外改动。完整候选稿待作者逐线确认，不晋升正式档案，不派03。",
       "agent": "formal_vol3_02_j3"
     }
   ],
@@ -1154,9 +1184,23 @@
         "V2-03-02-V1.1",
         "V2-03-03-LIST-V1"
       ],
-      "status": "返修中",
+      "status": "待作者复核",
       "fix": "J3重构总纲；作者先对齐，03暂停。",
-      "verification": "待新总纲、A档核对和作者反馈"
+      "verification": "J3候选V1.3已完成；重点/情感节点/因果是否改善，待作者确认，不宣称通过。"
+    },
+    {
+      "id": "V2-03-I-003",
+      "scope": "V2",
+      "role": "02",
+      "category": "知情边界与输入遗漏",
+      "title": "J3 V1.2 林北川与苏家证件调查再次混线；丝巾年礼有受赠人歧义",
+      "affected": [
+        "V2-03-02-V1.2"
+      ],
+      "status": "已关闭",
+      "source": "00 A档核对；J3派发包未明确林北川独立资金追踪的既定边界",
+      "fix": "00补锁定事实，责成02仅修正两处保留其他原文",
+      "verification": "Git diff核对V1.2→V1.3仅指定两处，独立资金追查明确，丝巾原受赠人不改。"
     }
   ],
   "decisions": [],
@@ -1198,7 +1242,7 @@
       "issue_ids": [
         "V2-03-I-002"
       ],
-      "validation": "待J3实际成果及作者复核"
+      "validation": "已完成首份J3候选V1.3；规则效果待作者确认"
     }
   ]
 }
